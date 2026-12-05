@@ -1,0 +1,1 @@
+function enchantment-continuum:generic/apply_modifier_all/player {"modifier":"{\"function\":\"minecraft:set_enchantments\",enchantments:{\"enchantment-continuum:charged\":0}}"}

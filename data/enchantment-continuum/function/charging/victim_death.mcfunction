@@ -1,0 +1,1 @@
+execute if entity @s[nbt={"Health":0f}] run tag @s add enchantment-continuum_charging_explosion

@@ -1,0 +1,1 @@
+$damage @s 8 enchantment-continuum:lightning_bolt_bypasses_cooldown by @n[nbt={"UUID":$(UUID)}]

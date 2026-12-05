@@ -1,0 +1,1 @@
+$summon minecraft:marker ~ ~ ~ {"Tags":["enchantment-continuum_felling_origin", "enchantment-continuum_id_$(task_id)"],"data":{"enchantment-continuum":{"felling":{"task_id":$(task_id)}}}}

@@ -1,0 +1,27 @@
+{
+    "parent":"enchantment-continuum:enchantment-continuum/charging",
+    "display":{
+        "title":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.self_replication.title",
+            "fallback":"Self Replication"
+        },
+        "description":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.self_replication.description",
+            "fallback":"Make a Charging enchantment with a Charging enchantment"
+        },
+        "show_toast":true,
+        "announce_to_chat":true,
+        "frame":"challenge",
+        "icon":"minecraft:crafting_table"
+    },
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:impossible"
+        }
+    },
+    "rewards":{
+        "experience":100
+    }
+}

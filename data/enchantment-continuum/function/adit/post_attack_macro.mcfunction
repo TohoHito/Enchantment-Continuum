@@ -1,0 +1,1 @@
+$data modify storage enchantment-continuum:player_data "$(UUID)"."adit"."enabled" set value 0

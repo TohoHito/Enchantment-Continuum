@@ -1,0 +1,1 @@
+$attribute @s minecraft:movement_speed modifier add enchantment-continuum:kiting $(amount) add_multiplied_base

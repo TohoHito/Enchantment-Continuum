@@ -1,0 +1,3 @@
+advancement revoke @s only enchantment-continuum:legacy_enchant
+execute store success score @s enchantment-continuum_tmp3 run function enchantment-continuum:generic/scan/scan {"predicate":{"predicates":{"minecraft:enchantments":[{"enchantments":"enchantment-continuum:legacy"}]}},"predicate_not":{"predicates":{"minecraft:custom_data":{"enchantment-continuum":{"legacy":{}}}}}}
+execute if score @s enchantment-continuum_tmp3 matches 1 run function enchantment-continuum:legacy/enchant_modify with storage enchantment-continuum:tmp "scan"."result"

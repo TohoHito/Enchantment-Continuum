@@ -1,0 +1,20 @@
+{
+    "type":"minecraft:entity_properties",
+    "entity":"this",
+    "predicate":{
+        "slots":{
+            "weapon.mainhand":{
+                "predicates":{
+                    "minecraft:enchantments":[
+                        {
+                            "enchantments":"enchantment-continuum:ore_miner",
+                            "levels":{
+                                "min":1
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

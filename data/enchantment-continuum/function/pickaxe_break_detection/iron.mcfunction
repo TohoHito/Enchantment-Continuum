@@ -1,0 +1,2 @@
+scoreboard players reset @s enchantment-continuum_iron_pickaxe
+function enchantment-continuum:pickaxe_break_detection/used

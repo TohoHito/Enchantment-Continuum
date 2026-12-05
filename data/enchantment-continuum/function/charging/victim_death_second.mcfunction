@@ -1,0 +1,1 @@
+tag @s remove enchantment-continuum_charging_explosion

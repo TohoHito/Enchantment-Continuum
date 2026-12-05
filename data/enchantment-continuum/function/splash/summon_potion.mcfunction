@@ -1,0 +1,2 @@
+$execute at @s positioned ^ ^ ^-0.2 if entity @s[type=minecraft:arrow] if data entity @s "item"."components"."minecraft:potion_contents" run summon minecraft:splash_potion ^ ^ ^0.1 {"Item":$(item)}
+execute at @s positioned ^ ^ ^-0.2 if entity @s[type=minecraft:spectral_arrow] run summon minecraft:splash_potion ~ ~ ~ {"Item":{"id":"minecraft:splash_potion","components":{"minecraft:potion_contents":{"custom_color":16777215,"custom_effects":[{"id":"minecraft:glowing","amplifier":0,duration:200,"show_icon":true,"show_particles":true}]}}}}

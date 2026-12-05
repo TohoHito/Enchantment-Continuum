@@ -1,0 +1,18 @@
+{
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:item_used_on_block",
+            "conditions":{
+                "location":{
+                    "type":"minecraft:match_tool",
+                    "predicate":{
+                        "items":"#minecraft:hoes"
+                    }
+                }
+            }
+        }
+    },
+    "rewards":{
+        "function":"enchantment-continuum:generic/hoe_right_click"
+    }
+}

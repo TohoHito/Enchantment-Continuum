@@ -1,0 +1,1 @@
+$data remove storage enchantment-continuum:player_data "$(UUID)"."electric_aspect"

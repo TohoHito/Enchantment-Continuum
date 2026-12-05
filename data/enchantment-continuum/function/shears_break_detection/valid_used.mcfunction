@@ -1,0 +1,1 @@
+execute if entity @s[tag=!enchantment-continuum_shears_right_click_tick] if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"weapon.mainhand":{"predicates":{"minecraft:enchantments":[{"enchantments":"enchantment-continuum:magnet"}]}}}}} run function enchantment-continuum:magnet/break_block

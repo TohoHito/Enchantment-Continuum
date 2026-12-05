@@ -1,0 +1,1 @@
+function enchantment-continuum:ore_eater/hit_block_macro with entity @s

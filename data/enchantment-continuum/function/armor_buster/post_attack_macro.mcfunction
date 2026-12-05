@@ -1,0 +1,1 @@
+$attribute @s minecraft:armor modifier add enchantment-continuum:armor_buster -$(amount) add_value

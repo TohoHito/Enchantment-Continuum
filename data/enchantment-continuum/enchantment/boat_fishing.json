@@ -1,0 +1,44 @@
+{
+    "description":{
+        "type":"translatable",
+        "translate":"enchantment.enchantment-continuum.boat_fishing",
+        "fallback":"Boat Fishing"
+    },
+    "supported_items":["minecraft:fishing_rod"],
+    "exclusive_set":"#enchantment-continuum:exclusive_set/lure",
+    "weight":2,
+    "max_level":3,
+    "min_cost":{
+        "base":15,
+        "per_level_above_first":9
+    },
+    "max_cost":{
+        "base":65,
+        "per_level_above_first":9
+    },
+    "anvil_cost":4,
+    "slots":["hand"],
+    "effects":{
+        "fishing_time_reduction":[
+            {
+                "effect":{
+                    "type":"minecraft:add",
+                    "value":{
+                        "type":"minecraft:linear",
+                        "base":10,
+                        "per_level_above_first":7.5
+                    }
+                },
+                "requirements":{
+                    "type":"minecraft:entity_properties",
+                    "entity":"this",
+                    "predicate":{
+                        "vehicle":{
+                            "minecraft:entity_type":"#enchantment-continuum:water_vehicles"
+                        }
+                    }
+                }
+            }
+        ]
+    }
+}

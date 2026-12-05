@@ -1,0 +1,10 @@
+{
+    "replace":false,
+    "values":[
+        "minecraft:fire_aspect",
+        "enchantment-continuum:ice_aspect",
+        "enchantment-continuum:poison_aspect",
+        "enchantment-continuum:wither_aspect",
+        "enchantment-continuum:electric_aspect"
+    ]
+}

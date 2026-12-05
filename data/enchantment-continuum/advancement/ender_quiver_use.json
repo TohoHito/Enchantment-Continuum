@@ -1,0 +1,22 @@
+{
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:consume_item",
+            "conditions":{
+                "item":{
+                    "items":"music_disc_cat",
+                    "predicates":{
+                        "minecraft:enchantments":[
+                            {
+                                "enchantments":"enchantment-continuum:ender_quiver"
+                            }
+                        ]
+                    }
+                }
+            }
+        }
+    },
+    "rewards":{
+        "function":"enchantment-continuum:ender_quiver/use_disc/advancement"
+    }
+}

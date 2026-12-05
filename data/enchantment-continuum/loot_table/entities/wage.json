@@ -1,0 +1,24 @@
+{
+    "pools":[
+        {
+            "entries":[
+                {
+                    "type":"minecraft:item",
+                    "name":"minecraft:emerald"
+                }
+            ],
+            "rolls":1
+        }
+    ],
+    "modifier":[
+        {
+            "type":"set_count",
+            "add":true,
+            "count":{
+                "type":"minecraft:uniform",
+                "max":2,
+                "min":0
+            }
+        }
+    ]
+}

@@ -1,0 +1,9 @@
+{
+    "replace":false,
+    "values":[
+        "minecraft:fortune",
+        "minecraft:silk_touch",
+        "enchantment-continuum:smelting_touch",
+        "enchantment-continuum:compression"
+    ]
+}

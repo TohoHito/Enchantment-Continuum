@@ -1,0 +1,1 @@
+function enchantment-continuum:smelting_touch/post_attack_macro with entity @s

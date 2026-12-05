@@ -1,0 +1,10 @@
+{
+    "replace":false,
+    "values":[
+        "minecraft:efficiency",
+        "enchantment-continuum:mob_miner",
+        "enchantment-continuum:deep_excavation",
+        "enchantment-continuum:multi_tool",
+        "enchantment-continuum:flattener"
+    ]
+}

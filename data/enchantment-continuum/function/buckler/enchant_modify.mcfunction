@@ -1,0 +1,6 @@
+$item modify entity @s $(slot).$(index) {"type":"set_components","components":{"minecraft:use_effects":{"can_sprint":true,"interact_vibrations":true,"speed_multiplier":1},"minecraft:blocks_attacks":{"block_delay_seconds":0.25,"bypassed_by":"#minecraft:bypasses_shield","damage_reductions":[{"base":0,"factor":1,"horizontal_blocking_angle":30}],"block_sound":"minecraft:item.shield.block","disabled_sound":"item.shield.break"}}}
+summon minecraft:armor_stand ~ ~ ~ {"Marker":true,"Tags":["enchantment-continuum_buckler_copy"],Invisible:true}
+$item replace entity @n[type=minecraft:armor_stand,tag=enchantment-continuum_buckler_copy] weapon.mainhand from entity @s $(slot).$(index)
+data modify entity @n[type=minecraft:armor_stand,tag=enchantment-continuum_buckler_copy] "equipment"."mainhand"."components"."minecraft:custom_data"."enchantment-continuum"."buckler" set value {}
+$item replace entity @s $(slot).$(index) from entity @n[type=minecraft:armor_stand,tag=enchantment-continuum_buckler_copy] weapon.mainhand
+kill @e[type=minecraft:armor_stand,tag=enchantment-continuum_buckler_copy]

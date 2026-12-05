@@ -1,0 +1,2 @@
+function enchantment-continuum:electric_aspect/player_macro with storage enchantment-continuum:tmp "electric_aspect"
+$execute unless data storage enchantment-continuum:player_data "$(UUID)"."electric_aspect"[0] run tag @s[tag=enchantment-continuum_electric_aspect_damage] remove enchantment-continuum_electric_aspect

@@ -1,0 +1,3 @@
+$execute unless predicate {"type":"minecraft:all_of",terms:[{"type":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"inventory.$(index)":$(predicate)}}},{"type":"minecraft:inverted","term":{"type":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"inventory.$(index)":$(predicate_not)}}}}]} run return fail
+$data merge storage enchantment-continuum:tmp {"scan":{"result":{"slot":"inventory","index":$(index)}}}
+return 0

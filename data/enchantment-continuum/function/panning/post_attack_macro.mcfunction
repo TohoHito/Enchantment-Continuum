@@ -1,0 +1,1 @@
+$data modify storage enchantment-continuum:player_data "$(UUID)"."panning"."enabled" set value 0

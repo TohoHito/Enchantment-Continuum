@@ -1,0 +1,24 @@
+{
+    "parent":"enchantment-continuum:enchantment-continuum/root",
+    "display":{
+        "title":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.crash.title",
+            "fallback":"I'm talking to a Dead Man"
+        },
+        "description":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.crash.description",
+            "fallback":"Survive an Elytra Crash with Collision Safety enchantment"
+        },
+        "show_toast":true,
+        "announce_to_chat":true,
+        "frame":"goal",
+        "icon":"minecraft:elytra"
+    },
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:impossible"
+        }
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "description":{
+        "type":"translatable",
+        "translate":"enchantment.enchantment-continuum.mob_miner",
+        "fallback":"Mob Miner",
+        "color":"aqua"
+    },
+    "supported_items":"#minecraft:pickaxes",
+    "exclusive_set":"#enchantment-continuum:exclusive_set/efficiency",
+    "weight":2,
+    "max_level":1,
+    "min_cost":{
+        "base":25,
+        "per_level_above_first":0
+    },
+    "max_cost":{
+        "base":75,
+        "per_level_above_first":0
+    },
+    "anvil_cost":4,
+    "slots":["mainhand"],
+    "effects":{
+        "minecraft:damage":[
+            {
+                "effect":{
+                    "type":"minecraft:add",
+                    "value":20
+                },
+                "requirements":{
+                    "type":"minecraft:entity_properties",
+                    "entity":"this",
+                    "predicate":{
+                        "minecraft:entity_type":"#enchantment-continuum:minenable"
+                    }
+                }
+            }
+        ]
+    }
+}

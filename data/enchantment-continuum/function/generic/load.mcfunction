@@ -1,0 +1,56 @@
+scoreboard objectives add enchantment-continuum_ice_time dummy
+scoreboard objectives add enchantment-continuum_ice_damage_time dummy
+scoreboard objectives add enchantment-continuum_death_detect deathCount
+scoreboard objectives add enchantment-continuum_straight dummy
+scoreboard objectives add enchantment-continuum_steam_engine dummy
+scoreboard objectives add enchantment-continuum_cooldown_of_damage_bypasses_cooldown dummy
+scoreboard objectives add enchantment-continuum_quick_draw_cooldown dummy
+scoreboard objectives add enchantment-continuum_quick_draw_selected_id dummy
+scoreboard objectives add enchantment-continuum_quick_draw_time dummy
+scoreboard objectives add enchantment-continuum_charging dummy
+scoreboard objectives add enchantment-continuum_bow_charge dummy
+scoreboard objectives add enchantment-continuum_bow_charge_d dummy
+scoreboard objectives add enchantment-continuum_heart_buster dummy
+scoreboard objectives add enchantment-continuum_armor_buster dummy
+scoreboard objectives add enchantment-continuum_smash dummy
+scoreboard objectives add enchantment-continuum_blinder dummy
+scoreboard objectives add enchantment-continuum_ender_escape dummy
+scoreboard objectives add enchantment-continuum_ender_quiver_auto_remove dummy
+scoreboard objectives add enchantment-continuum_recovery_damage_count minecraft.custom:minecraft.damage_taken
+scoreboard objectives add enchantment-continuum_tmp1 dummy
+scoreboard objectives add enchantment-continuum_tmp2 dummy
+scoreboard objectives add enchantment-continuum_tmp3 dummy
+scoreboard objectives add enchantment-continuum_wooden_pickhoe minecraft.used:minecraft.wooden_pickaxe
+scoreboard objectives add enchantment-continuum_stone_pickaxe minecraft.used:minecraft.stone_pickaxe
+scoreboard objectives add enchantment-continuum_copper_pickaxe minecraft.used:minecraft.copper_pickaxe
+scoreboard objectives add enchantment-continuum_iron_pickaxe minecraft.used:minecraft.iron_pickaxe
+scoreboard objectives add enchantment-continuum_golden_pickaxe minecraft.used:minecraft.golden_pickaxe
+scoreboard objectives add enchantment-continuum_diamond_pickaxe minecraft.used:minecraft.diamond_pickaxe
+scoreboard objectives add enchantment-continuum_netherite_pickaxe minecraft.used:minecraft.netherite_pickaxe
+scoreboard objectives add enchantment-continuum_wooden_axe minecraft.used:minecraft.wooden_axe
+scoreboard objectives add enchantment-continuum_stone_axe minecraft.used:minecraft.stone_axe
+scoreboard objectives add enchantment-continuum_copper_axe minecraft.used:minecraft.copper_axe
+scoreboard objectives add enchantment-continuum_iron_axe minecraft.used:minecraft.iron_axe
+scoreboard objectives add enchantment-continuum_golden_axe minecraft.used:minecraft.golden_axe
+scoreboard objectives add enchantment-continuum_diamond_axe minecraft.used:minecraft.diamond_axe
+scoreboard objectives add enchantment-continuum_netherite_axe minecraft.used:minecraft.netherite_axe
+scoreboard objectives add enchantment-continuum_wooden_shovel minecraft.used:minecraft.wooden_shovel
+scoreboard objectives add enchantment-continuum_stone_shovel minecraft.used:minecraft.stone_shovel
+scoreboard objectives add enchantment-continuum_copper_shovel minecraft.used:minecraft.copper_shovel
+scoreboard objectives add enchantment-continuum_iron_shovel minecraft.used:minecraft.iron_shovel
+scoreboard objectives add enchantment-continuum_golden_shovel minecraft.used:minecraft.golden_shovel
+scoreboard objectives add enchantment-continuum_diamond_shovel minecraft.used:minecraft.diamond_shovel
+scoreboard objectives add enchantment-continuum_netherite_shovel minecraft.used:minecraft.netherite_shovel
+scoreboard objectives add enchantment-continuum_wooden_hoe minecraft.used:minecraft.wooden_hoe
+scoreboard objectives add enchantment-continuum_stone_hoe minecraft.used:minecraft.stone_hoe
+scoreboard objectives add enchantment-continuum_copper_hoe minecraft.used:minecraft.copper_hoe
+scoreboard objectives add enchantment-continuum_iron_hoe minecraft.used:minecraft.iron_hoe
+scoreboard objectives add enchantment-continuum_golden_hoe minecraft.used:minecraft.golden_hoe
+scoreboard objectives add enchantment-continuum_diamond_hoe minecraft.used:minecraft.diamond_hoe
+scoreboard objectives add enchantment-continuum_netherite_hoe minecraft.used:minecraft.netherite_hoe
+scoreboard objectives add enchantment-continuum_shears minecraft.used:minecraft.shears
+execute unless function enchantment-continuum:generic/setting/exist run function enchantment-continuum:generic/setting/initialize
+execute store result storage enchantment-continuum:tmp "time" long 1 run time query gametime
+function enchantment-continuum:generic/time_reset with storage enchantment-continuum:tmp
+kill @e[type=minecraft:armor_stand,tag=enchantment-continuum_slot_observation_evolve]
+kill @e[type=minecraft:armor_stand,tag=enchantment-continuum_slot_observation_set_slots]

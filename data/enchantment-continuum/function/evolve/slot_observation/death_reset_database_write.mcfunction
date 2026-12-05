@@ -1,0 +1,1 @@
+$data modify storage enchantment-continuum:data "evolve"."state"."$(id)"."alive" set value 0

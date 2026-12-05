@@ -1,0 +1,2 @@
+advancement revoke @s only enchantment-continuum:sonic_edge_apply
+execute if predicate enchantment-continuum:generic/has_empty_book if predicate {"type":"minecraft:random_chance","chance":0.5} run function enchantment-continuum:sonic_edge/apply

@@ -1,0 +1,1 @@
+advancement grant @s only enchantment-continuum:enchantment-continuum/torch_fire

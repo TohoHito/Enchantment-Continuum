@@ -1,0 +1,23 @@
+{
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:inventory_changed",
+            "conditions":{
+                "items":[
+                    {
+                        "predicates":{
+                            "minecraft:custom_data":{
+                                "enchantment-continuum":{
+                                    "glaive":{}
+                                }
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "rewards":{
+        "function":"enchantment-continuum:glaive/remove"
+    }
+}

@@ -1,0 +1,1 @@
+$execute as @e[type=minecraft:lightning_bolt] if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:type_specific/lightning":{"entity_struck":{"nbt":{"UUID":$(UUID)}}}}} as @n[nbt={"UUID":$(UUID)}] run function enchantment-continuum:charging/charge

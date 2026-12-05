@@ -1,0 +1,42 @@
+{
+    "description":{
+        "type":"translatable",
+        "translate":"enchantment.enchantment-continuum.ice_aspect",
+        "fallback":"Ice Aspect"
+    },
+    "supported_items":"#enchantment-continuum:enchantable/aspect",
+    "primary_items":"#minecraft:enchantable/melee_weapon",
+    "exclusive_set":"#enchantment-continuum:aspect",
+    "weight":2,
+    "max_level":2,
+    "min_cost":{
+        "base":10,
+        "per_level_above_first":20
+    },
+    "max_cost":{
+        "base":60,
+        "per_level_above_first":20
+    },
+    "anvil_cost":4,
+    "slots":["mainhand"],
+    "effects":{
+        "minecraft:post_attack":[
+            {
+                "effect":{
+                    "type":"minecraft:run_function",
+                    "function":"enchantment-continuum:ice_aspect/attacker"
+                },
+                "enchanted":"attacker",
+                "affected":"attacker"
+            },
+            {
+                "effect":{
+                    "type":"minecraft:run_function",
+                    "function":"enchantment-continuum:ice_aspect/victim"
+                },
+                "enchanted":"attacker",
+                "affected":"victim"
+            }
+        ]
+    }
+}

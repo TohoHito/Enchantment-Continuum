@@ -1,0 +1,24 @@
+{
+    "parent":"enchantment-continuum:enchantment-continuum/root",
+    "display":{
+        "title":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.felling.title",
+            "fallback":"CutAll"
+        },
+        "description":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.felling.description",
+            "fallback":"Cut down a tree with Felling enchantment"
+        },
+        "show_toast":true,
+        "announce_to_chat":true,
+        "frame":"task",
+        "icon":"minecraft:diamond_axe"
+    },
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:impossible"
+        }
+    }
+}

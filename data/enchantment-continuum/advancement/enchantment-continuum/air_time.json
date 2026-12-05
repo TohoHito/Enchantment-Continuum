@@ -1,0 +1,54 @@
+{
+    "parent":"enchantment-continuum:enchantment-continuum/root",
+    "display":{
+        "title":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.air_time.title",
+            "fallback":"Air Time"
+        },
+        "description":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.air_time.description",
+            "fallback":"Equip Rabbit Jumper, Floating or Apollo enchanted boots"
+        },
+        "show_toast":true,
+        "announce_to_chat":true,
+        "frame":"task",
+        "icon":"minecraft:copper_boots"
+    },
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:inventory_changed",
+            "conditions":{
+                "items":[
+                    {
+                        "predicates":{
+                            "minecraft:enchantments":[
+                                {
+                                    "enchantments":"#enchantment-continuum:air_time"
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "player":{
+                    "type":"minecraft:entity_properties",
+                    "entity":"this",
+                    "predicate":{
+                        "slots":{
+                            "armor.feet":{
+                                "predicates":{
+                                    "minecraft:enchantments":[
+                                        {
+                                            "enchantments":"#enchantment-continuum:exclusive_set/jump"
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

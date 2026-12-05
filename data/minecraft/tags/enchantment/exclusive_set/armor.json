@@ -1,0 +1,13 @@
+{
+    "replace":false,
+    "values":[
+        "minecraft:protection",
+        "minecraft:blast_protection",
+        "minecraft:fire_protection",
+        "minecraft:projectile_protection",
+        "enchantment-continuum:immunity",
+        "enchantment-continuum:over_health",
+        "enchantment-continuum:magic_protection",
+        "enchantment-continuum:muscle"
+    ]
+}

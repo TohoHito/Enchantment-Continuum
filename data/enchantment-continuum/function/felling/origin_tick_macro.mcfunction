@@ -1,0 +1,5 @@
+$data modify storage enchantment-continuum:tmp "felling"."UUID" set from storage enchantment-continuum:data "felling"."tasks"."$(task_id)"."UUID"
+$data modify storage enchantment-continuum:tmp "felling"."task_id" set value $(task_id)
+function enchantment-continuum:felling/player_function with storage enchantment-continuum:tmp "felling"
+$execute as @n[type=minecraft:marker,tag=enchantment-continuum_felling_marker,tag=enchantment-continuum_id_$(task_id)] at @s run function enchantment-continuum:felling/marker_tick with storage enchantment-continuum:tmp "felling"
+$execute unless entity @e[type=minecraft:marker,tag=enchantment-continuum_felling_marker,tag=enchantment-continuum_id_$(task_id)] run function enchantment-continuum:felling/origin_task_kill with storage enchantment-continuum:tmp "felling"

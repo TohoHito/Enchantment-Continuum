@@ -1,0 +1,1 @@
+loot spawn ~ ~ ~ loot enchantment-continuum:entities/wage

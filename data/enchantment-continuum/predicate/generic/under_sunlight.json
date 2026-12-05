@@ -1,0 +1,31 @@
+{
+    "type":"minecraft:all_of",
+    "terms":[
+        {
+            "type":"minecraft:time_check",
+            "value":{
+                "max":12000,
+                "min":0
+            },
+            "period":24000,
+            "clock":"minecraft:overworld"
+        },
+        {
+            "type":"minecraft:inverted",
+            "term":{
+                "type":"minecraft:weather_check",
+                "raining":true
+            }
+        },
+        {
+            "type":"entity_properties",
+            "entity":"this",
+            "predicate":{
+                "location":{
+                    "can_see_sky":true,
+                    "dimension":"minecraft:overworld"
+                }
+            }
+        }
+    ]
+}

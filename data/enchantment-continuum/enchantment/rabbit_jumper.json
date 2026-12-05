@@ -1,0 +1,35 @@
+{
+    "description":{
+        "type":"translatable",
+        "translate":"enchantment.enchantment-continuum.rabbit_jumper",
+        "fallback":"Rabbit Jumper"
+    },
+    "supported_items":"#minecraft:enchantable/foot_armor",
+    "exclusive_set":"#enchantment-continuum:exclusive_set/jump",
+    "weight":4,
+    "max_level":2,
+    "min_cost":{
+        "base":1,
+        "per_level_above_first":10
+    },
+    "max_cost":{
+        "base":30,
+        "per_level_above_first":10
+    },
+    "anvil_cost":2,
+    "slots":["feet"],
+    "effects":{
+        "minecraft:attributes":[
+            {
+                "attribute":"minecraft:jump_strength",
+                "id":"enchantment-continuum:rabbit_jumper",
+                "operation":"add_value",
+                "amount":{
+                    "type":"minecraft:linear",
+                    "base":0.08,
+                    "per_level_above_first":0.08
+                }
+            }
+        ]
+    }
+}

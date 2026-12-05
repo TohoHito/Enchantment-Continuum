@@ -1,0 +1,1 @@
+function enchantment-continuum:compression/post_attack_macro with entity @s

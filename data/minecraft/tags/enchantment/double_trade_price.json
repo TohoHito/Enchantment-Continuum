@@ -1,0 +1,18 @@
+{
+    "replace":false,
+    "values":[
+        "enchantment-continuum:mob_miner",
+        "enchantment-continuum:catapult",
+        "enchantment-continuum:wither_aspect",
+        "enchantment-continuum:pig_dream",
+        "enchantment-continuum:explosive",
+        "enchantment-continuum:juggernaut",
+        "enchantment-continuum:disguise",
+        "enchantment-continuum:legacy",
+        "enchantment-continuum:charging",
+        "enchantment-continuum:hyper_pumpkin",
+        "enchantment-continuum:torch_launcher",
+        "enchantment-continuum:ender_escape",
+        "enchantment-continuum:anti-enchantment"
+    ]
+}

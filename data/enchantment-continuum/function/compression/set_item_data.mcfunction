@@ -1,0 +1,2 @@
+data modify entity @s "Item"."components"."minecraft:custom_data"."enchantment-continuum"."compression" set value {}
+data modify entity @s "Item"."components"."minecraft:enchantment_glint_override" set value true

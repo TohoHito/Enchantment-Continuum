@@ -1,0 +1,56 @@
+{
+    "display":{
+        "icon":{
+            "id":"minecraft:enchanted_book"
+        },
+        "background":"minecraft:block/bookshelf",
+        "title":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.root.title",
+            "fallback":"Enchantment Continuum"
+        },
+        "description":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.root.description",
+            "fallback":"Frontier of Enchantments"
+        },
+        "show_toast":true,
+        "announce_to_chat":true,
+        "frame":"task"
+    },
+    "criteria":{
+        "not_book":{
+            "trigger":"minecraft:inventory_changed",
+            "conditions":{
+                "items":[
+                    {
+                        "predicates":{
+                            "minecraft:enchantments":[
+                                {
+                                    "enchantments":"#enchantment-continuum:added_enchantments"
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        "book":{
+            "trigger":"minecraft:inventory_changed",
+            "conditions":{
+                "items":[
+                    {
+                        "predicates":{
+                            "minecraft:stored_enchantments":[
+                                {
+                                    "enchantments":"#enchantment-continuum:added_enchantments"
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "requirements":[["book","not_book"]]
+}

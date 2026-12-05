@@ -1,0 +1,1 @@
+function enchantment-continuum:pollution_curse/enchantment/hit_block_macro with entity @s

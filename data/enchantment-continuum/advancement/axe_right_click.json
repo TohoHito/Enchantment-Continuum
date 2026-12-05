@@ -1,0 +1,18 @@
+{
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:item_used_on_block",
+            "conditions":{
+                "location":{
+                    "type":"minecraft:match_tool",
+                    "predicate":{
+                        "items":"#minecraft:axes"
+                    }
+                }
+            }
+        }
+    },
+    "rewards":{
+        "function":"enchantment-continuum:generic/axe_right_click"
+    }
+}

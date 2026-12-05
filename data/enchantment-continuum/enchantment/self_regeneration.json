@@ -1,0 +1,22 @@
+{
+    "description":{
+        "type":"translatable",
+        "translate":"enchantment.enchantment-continuum.self_regeneration",
+        "fallback":"Self-Regeneration"
+    },
+    "supported_items":"#minecraft:enchantable/durability",
+    "exclusive_set":"#enchantment-continuum:exclusive_set/mending",
+    "weight":3,
+    "max_level":3,
+    "min_cost":{
+        "base":10,
+        "per_level_above_first":15
+    },
+    "max_cost":{
+        "base":25,
+        "per_level_above_first":15
+    },
+    "anvil_cost":4,
+    "slots":["any"],
+    "effects":{}
+}

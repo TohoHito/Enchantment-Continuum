@@ -1,0 +1,1 @@
+function enchantment-continuum:evolve/slot_observation/scan_init with entity @s

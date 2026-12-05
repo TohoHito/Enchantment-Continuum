@@ -1,0 +1,8 @@
+{
+    "replace":false,
+    "values":[
+        "minecraft:lunge",
+        "enchantment-continuum:cavalry",
+        "enchantment-continuum:pike"
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "description":{
+        "type":"translatable",
+        "translate":"enchantment.enchantment-continuum.tapetum",
+        "fallback":"Tapetum"
+    },
+    "supported_items":"#minecraft:enchantable/head_armor",
+    "weight":2,
+    "max_level":1,
+    "min_cost":{
+        "base":25,
+        "per_level_above_first":0
+    },
+    "max_cost":{
+        "base":50,
+        "per_level_above_first":0
+    },
+    "anvil_cost":2,
+    "slots":["head"],
+    "effects":{
+        "minecraft:tick":[
+            {
+                "effect":{
+                    "type":"minecraft:run_function",
+                    "function":"enchantment-continuum:tapetum/tick"
+                },
+                "requirements":{
+                    "type":"minecraft:time_check",
+                    "value":0,
+                    "period":10,
+                    "clock":"enchantment-continuum:gametime"
+                }
+            }
+        ]
+    }
+}

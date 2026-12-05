@@ -1,0 +1,1 @@
+execute if predicate enchantment-continuum:pickaxe_break_detection/valid_pickaxe run function enchantment-continuum:pickaxe_break_detection/valid_used

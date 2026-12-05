@@ -1,0 +1,27 @@
+{
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:item_used_on_block",
+            "conditions":{
+                "location":{
+                    "type":"minecraft:all_of",
+                    "terms":[
+                        {
+                            "type":"minecraft:match_block",
+                            "blocks":"minecraft:carved_pumpkin"
+                        },
+                        {
+                            "type":"minecraft:match_tool",
+                            "predicate":{
+                                "items":"minecraft:shears"
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    },
+    "rewards":{
+        "function":"enchantment-continuum:hyper_pumpkin/enchanted_book"
+    }
+}

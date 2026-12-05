@@ -1,0 +1,2 @@
+$data modify storage enchantment-continuum:player_data "$(UUID)"."ender_quiver"."bows" set from entity @s "SelectedItem"
+function enchantment-continuum:ender_quiver/right_click_detector_components_set with storage enchantment-continuum:tmp "ender_quiver"

@@ -1,0 +1,3 @@
+advancement revoke @s only enchantment-continuum:pike_remove
+execute store success score @s enchantment-continuum_tmp3 run function enchantment-continuum:generic/scan/scan {"predicate":{"predicates":{"minecraft:custom_data":{"enchantment-continuum":{"pike":{}}}}},"predicate_not":{"predicates":{"minecraft:enchantments":[{"enchantments":"enchantment-continuum:pike"}]}}}
+execute if score @s enchantment-continuum_tmp3 matches 1 run function enchantment-continuum:pike/remove_modify with storage enchantment-continuum:tmp "scan"."result"

@@ -1,0 +1,1 @@
+$data modify storage enchantment-continuum:tmp "slot_observation"."slot_and_index" set from storage enchantment-continuum:player_data "$(UUID)"."slot_observation"."slots"[$(count)]."name"

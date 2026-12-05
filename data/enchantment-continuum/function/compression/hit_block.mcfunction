@@ -1,0 +1,1 @@
+function enchantment-continuum:compression/hit_block_macro with entity @s

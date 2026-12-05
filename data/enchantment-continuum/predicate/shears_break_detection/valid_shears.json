@@ -1,0 +1,18 @@
+{
+    "type":"minecraft:entity_properties",
+    "entity":"this",
+    "predicate":{
+        "slots":{
+            "weapon.mainhand":{
+                "items":"minecraft:shears",
+                "predicates":{
+                    "enchantments":[
+                        {
+                            "enchantments":"#enchantment-continuum:shears_break_detecting"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,1 @@
+particle entity_effect{"color":[88,89,187,0.8]} ~ ~ ~ 0.25 0.25 0.25 1 50

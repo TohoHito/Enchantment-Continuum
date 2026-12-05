@@ -1,0 +1,1 @@
+function enchantment-continuum:replant/hit_block_macro with entity @s

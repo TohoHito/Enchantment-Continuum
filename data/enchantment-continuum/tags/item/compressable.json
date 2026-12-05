@@ -1,0 +1,15 @@
+{
+    "replace":false,
+    "values":[
+        "minecraft:coal",
+        "minecraft:raw_copper",
+        "minecraft:raw_iron",
+        "minecraft:raw_gold",
+        "minecraft:lapis_lazuli",
+        "minecraft:redstone",
+        "minecraft:emerald",
+        "minecraft:diamond",
+        "minecraft:resin_clump",
+        "minecraft:wheat"
+    ]
+}

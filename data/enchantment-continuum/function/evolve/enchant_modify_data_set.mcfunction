@@ -1,0 +1,4 @@
+function enchantment-continuum:evolve/enchant_database_set
+data modify entity @s "equipment"."mainhand"."components"."minecraft:custom_data"."enchantment-continuum"."evolve" set value {"exp":0}
+data modify entity @s "equipment"."mainhand"."components"."minecraft:custom_data"."enchantment-continuum"."evolve"."level" set from entity @s "equipment"."mainhand"."components"."minecraft:enchantments"."enchantment-continuum:evolve"
+data modify entity @s "equipment"."mainhand"."components"."minecraft:custom_data"."enchantment-continuum"."evolve"."id" set from storage enchantment-continuum:tmp "evolve"."id"

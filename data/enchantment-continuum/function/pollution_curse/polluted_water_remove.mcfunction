@@ -1,0 +1,2 @@
+tag @s remove enchantment-continuum_pollution_curse_polluted_water
+attribute @s minecraft:block_break_speed modifier remove enchantment-continuum:polluted_water

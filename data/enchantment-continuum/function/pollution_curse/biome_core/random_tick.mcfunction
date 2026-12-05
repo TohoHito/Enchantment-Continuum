@@ -1,0 +1,2 @@
+execute store result score @s enchantment-continuum_tmp1 if entity @e[type=minecraft:marker,tag=enchantment-continuum_pollution_curse_wart_marker,distance=..30]
+execute if score @s enchantment-continuum_tmp1 matches ..2 run function enchantment-continuum:pollution_curse/biome_core/wart_generate_manager

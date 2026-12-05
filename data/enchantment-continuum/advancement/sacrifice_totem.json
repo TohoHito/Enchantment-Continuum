@@ -1,0 +1,29 @@
+{
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:used_totem",
+            "conditions":{
+                "player":{
+                    "type":"minecraft:entity_properties",
+                    "entity":"this",
+                    "predicate":{
+                        "slots":{
+                            "weapon.mainhand":{
+                                "predicates":{
+                                    "minecraft:enchantments":[
+                                        {
+                                            "enchantments":"enchantment-continuum:sacrifice"
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "rewards":{
+        "function":"enchantment-continuum:sacrifice/totem"
+    }
+}

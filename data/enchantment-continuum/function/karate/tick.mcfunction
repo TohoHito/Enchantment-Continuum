@@ -1,0 +1,1 @@
+execute unless entity @s[tag=enchantment-continuum_karate] if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"weapon.mainhand":{"items":"minecraft:air"}}}} run function enchantment-continuum:karate/set

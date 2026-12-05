@@ -1,0 +1,3 @@
+advancement revoke @s only enchantment-continuum:buckler_remove
+execute store success score @s enchantment-continuum_tmp3 run function enchantment-continuum:generic/scan/scan {"predicate":{"predicates":{"minecraft:custom_data":{"enchantment-continuum":{"buckler":{}}}}},"predicate_not":{"predicates":{"minecraft:enchantments":[{"enchantments":"enchantment-continuum:buckler"}]}}}
+execute if score @s enchantment-continuum_tmp3 matches 1 run function enchantment-continuum:buckler/remove_modify with storage enchantment-continuum:tmp "scan"."result"

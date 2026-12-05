@@ -1,0 +1,2 @@
+execute if entity @s[type=!#enchantment-continuum:polluted_biome_tick_blacklist] run function enchantment-continuum:pollution_curse/polluted_biome_tick_no_marker
+execute if entity @s[type=minecraft:marker,tag=enchantment-continuum_pollution_curse_wart_marker] run function enchantment-continuum:pollution_curse/warts/tick

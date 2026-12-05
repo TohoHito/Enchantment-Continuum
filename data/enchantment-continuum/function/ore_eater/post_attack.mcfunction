@@ -1,0 +1,1 @@
+function enchantment-continuum:ore_eater/post_attack_macro with entity @s

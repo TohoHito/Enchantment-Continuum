@@ -1,0 +1,1 @@
+$attribute @s minecraft:knockback_resistance modifier add enchantment-continuum:bracing $(amount) add_value

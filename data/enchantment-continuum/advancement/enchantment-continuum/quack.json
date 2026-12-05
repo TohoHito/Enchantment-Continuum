@@ -1,0 +1,28 @@
+{
+    "parent":"minecraft:adventure/heart_transplanter",
+    "display":{
+        "title":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.quack.title",
+            "fallback":"Quack"
+        },
+        "description":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.quack.description",
+            "fallback":"Betray your wooden Patient!"
+        },
+        "show_toast":true,
+        "announce_to_chat":true,
+        "frame":"challenge",
+        "icon":"minecraft:iron_axe",
+        "hidden":true
+    },
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:impossible"
+        }
+    },
+    "rewards":{
+        "experience":100
+    }
+}

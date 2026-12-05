@@ -1,0 +1,27 @@
+{
+    "parent":"enchantment-continuum:enchantment-continuum/sacrifice_recoil",
+    "display":{
+        "title":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.sacrifice.title",
+            "fallback":"SACRIFICE"
+        },
+        "description":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.sacrifice.description",
+            "fallback":"Die as a Sacrifice"
+        },
+        "show_toast":true,
+        "announce_to_chat":true,
+        "frame":"challenge",
+        "icon":"minecraft:oxeye_daisy"
+    },
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:impossible"
+        }
+    },
+    "rewards":{
+        "experience":1000
+    }
+}

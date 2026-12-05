@@ -1,0 +1,1 @@
+summon minecraft:marker ~ ~1 ~ {"Tags":["enchantment-continuum_adit_break_marker0"]}

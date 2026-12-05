@@ -1,0 +1,1 @@
+function enchantment-continuum:infection_curse/inventory_infection

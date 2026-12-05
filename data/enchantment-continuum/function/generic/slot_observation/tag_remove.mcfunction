@@ -1,0 +1,1 @@
+tag @s remove enchantment-continuum_slot_observation

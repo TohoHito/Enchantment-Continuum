@@ -1,0 +1,76 @@
+{
+    "description":{
+        "type":"translatable",
+        "translate":"enchantment.minecraft.unbreaking",
+        "fallback":"Unbreaking",
+        "color":"aqua"
+    },
+    "supported_items":"#minecraft:enchantable/durability",
+    "weight":1,
+    "max_level":5,
+    "min_cost":{
+        "base":5,
+        "per_level_above_first":8
+    },
+    "max_cost":{
+        "base":55,
+        "per_level_above_first":8
+    },
+    "anvil_cost":2,
+    "slots":["any"],
+    "effects": {
+    "minecraft:item_damage": [
+        {
+            "effect": {
+                "type": "minecraft:remove_binomial",
+                "chance": {
+                    "type": "minecraft:fraction",
+                    "denominator": {
+                        "type": "minecraft:linear",
+                        "base": 10.0,
+                        "per_level_above_first": 5.0
+                    },
+                    "numerator": {
+                        "type": "minecraft:linear",
+                        "base": 2.0,
+                        "per_level_above_first": 2.0
+                    }
+                }
+            },
+            "requirements": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                    "items": "#minecraft:enchantable/armor"
+                }
+            }
+        },
+        {
+            "effect": {
+            "type": "minecraft:remove_binomial",
+            "chance": {
+                "type": "minecraft:fraction",
+                "denominator": {
+                    "type": "minecraft:linear",
+                    "base": 2.0,
+                    "per_level_above_first": 1.0
+                },
+                "numerator": {
+                    "type": "minecraft:linear",
+                    "base": 1.0,
+                    "per_level_above_first": 1.0
+                }
+            }
+            },
+            "requirements": {
+            "type": "minecraft:inverted",
+            "term": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                    "items": "#minecraft:enchantable/armor"
+                }
+            }
+            }
+        }
+        ]
+    }
+}

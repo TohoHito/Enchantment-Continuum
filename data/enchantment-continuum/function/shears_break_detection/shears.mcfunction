@@ -1,0 +1,2 @@
+scoreboard players reset @s enchantment-continuum_shears
+function enchantment-continuum:shears_break_detection/used

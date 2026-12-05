@@ -1,0 +1,2 @@
+execute store result storage enchantment-continuum:tmp "floating"."time" float 0.5 run data get entity @s "equipment"."feet"."components"."minecraft:enchantments"."enchantment-continuum:floating"
+function enchantment-continuum:floating/macro with storage enchantment-continuum:tmp "floating"

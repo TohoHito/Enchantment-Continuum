@@ -1,0 +1,2 @@
+execute positioned ~-0.25 ~-0.25 ~-0.25 as @e[type=minecraft:item,tag=enchantment-continuum_felling_item,dx=1.5,dy=1.5,dz=1.5] at @s run function enchantment-continuum:smelting_touch/processing
+particle minecraft:flame ~ ~ ~ 0.25 0.25 0.25 0 5

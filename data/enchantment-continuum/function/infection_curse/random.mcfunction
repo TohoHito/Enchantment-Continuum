@@ -1,0 +1,1 @@
+execute if predicate {"type":"minecraft:random_chance","chance":0.005} run function enchantment-continuum:infection_curse/inventory_infection

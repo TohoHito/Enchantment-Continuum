@@ -1,0 +1,2 @@
+execute if data entity @s "SelectedItem" store result storage enchantment-continuum:tmp "heart_buster"."level" int 1 run data get entity @s "SelectedItem"."components"."minecraft:enchantments"."enchantment-continuum:heart_buster"
+execute if data entity @s "equipment"."mainhand" store result storage enchantment-continuum:tmp "heart_buster"."level" int 1 run data get entity @s "equipment"."mainhand"."components"."minecraft:enchantments"."enchantment-continuum:heart_buster"

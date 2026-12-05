@@ -1,0 +1,1 @@
+execute as @n[type=minecraft:ender_dragon] at @s run function enchantment-continuum:heart_buster/post_attack_victim

@@ -1,0 +1,3 @@
+advancement revoke @s only enchantment-continuum:stabbing_enchant
+execute store success score @s enchantment-continuum_tmp3 run function enchantment-continuum:generic/scan/scan {"predicate":{"predicates":{"minecraft:enchantments":[{"enchantments":"enchantment-continuum:stabbing"}]}},"predicate_not":{"predicates":{"minecraft:custom_data":{"enchantment-continuum":{"stabbing":{}}}}}}
+execute if score @s enchantment-continuum_tmp3 matches 1 run function enchantment-continuum:stabbing/enchant_modify with storage enchantment-continuum:tmp "scan"."result"

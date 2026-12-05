@@ -1,0 +1,2 @@
+advancement revoke @s only enchantment-continuum:ender_escape_apply
+execute if predicate enchantment-continuum:generic/has_empty_book if predicate {"type":"minecraft:random_chance","chance":0.2} run function enchantment-continuum:ender_escape/apply

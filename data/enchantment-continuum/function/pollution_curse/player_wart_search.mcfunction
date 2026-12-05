@@ -1,0 +1,3 @@
+execute store result score @s enchantment-continuum_tmp3 if entity @e[distance=..7,type=minecraft:marker,tag=enchantment-continuum_pollution_curse_wart_marker]
+execute if score @s enchantment-continuum_tmp3 matches 1.. run effect give @s[gamemode=!creative,gamemode=!spectator] minecraft:mining_fatigue 1 0
+execute if score @s enchantment-continuum_tmp3 matches 6.. if predicate {"type":"minecraft:time_check","clock":"enchantment-continuum:gametime","period":40,"value":0} run effect give @s[gamemode=!creative,gamemode=!spectator] minecraft:wither 3 0

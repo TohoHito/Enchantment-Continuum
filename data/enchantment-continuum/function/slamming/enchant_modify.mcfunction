@@ -1,0 +1,6 @@
+$item modify entity @s $(slot).$(index) {"type":"set_components","components":{"minecraft:piercing_weapon":{"hit_sound":"minecraft:item.shield.block","sound":"minecraft:entity.player.attack.nodamage"},"minecraft:minimum_attack_charge":1,"minecraft:attack_range":{"hitbox_margin":1,"max_creative_reach":3.5,"max_reach":1.5,"min_creative_reach":0,"min_reach":0,mob_factor:1},"minecraft:weapon":{"item_damage_per_attack":1}}}
+summon minecraft:armor_stand ~ ~ ~ {"Marker":true,"Tags":["enchantment-continuum_slamming_copy"],Invisible:true}
+$item replace entity @n[type=minecraft:armor_stand,tag=enchantment-continuum_slamming_copy] weapon.mainhand from entity @s $(slot).$(index)
+data modify entity @n[type=minecraft:armor_stand,tag=enchantment-continuum_slamming_copy] "equipment"."mainhand"."components"."minecraft:custom_data"."enchantment-continuum"."slamming" set value {}
+$item replace entity @s $(slot).$(index) from entity @n[type=minecraft:armor_stand,tag=enchantment-continuum_slamming_copy] weapon.mainhand
+kill @e[type=minecraft:armor_stand,tag=enchantment-continuum_slamming_copy]

@@ -1,0 +1,1 @@
+$execute as @e[type=minecraft:marker,tag=enchantment-continuum_adit_marker] if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"nbt":{"data":{"enchantment-continuum":{"adit":{"Owner":$(UUID)}}}}}} at @s run function enchantment-continuum:adit/tick0_macro_execute

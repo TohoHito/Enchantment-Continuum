@@ -1,0 +1,2 @@
+scoreboard players reset @s enchantment-continuum_diamond_shovel
+function enchantment-continuum:shovel_break_detection/used

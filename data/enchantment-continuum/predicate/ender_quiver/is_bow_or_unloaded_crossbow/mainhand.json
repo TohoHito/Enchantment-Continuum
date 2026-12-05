@@ -1,0 +1,30 @@
+{
+    "type":"minecraft:any_of",
+    "terms":[
+        {
+            "type":"minecraft:entity_properties",
+            "entity":"this",
+            "predicate":{
+                "minecraft:slots":{
+                    "weapon.mainhand":{
+                        "items":"minecraft:bow"
+                    }
+                }
+            }
+        },
+        {
+            "type":"minecraft:entity_properties",
+            "entity":"this",
+            "predicate":{
+                "minecraft:slots":{
+                    "weapon.mainhand":{
+                        "items":"minecraft:crossbow",
+                        "components":{
+                            "minecraft:charged_projectiles":[]
+                        }
+                    }
+                }
+            }
+        }
+    ]
+}

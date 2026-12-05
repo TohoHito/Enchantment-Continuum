@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "min_format": 124,
+    "max_format": 129,
+    "description": {
+      "translate": "pack.enchantment-continuum.description",
+      "fallback": "100+ vanilla-styled enchantments"
+    }
+  }
+}

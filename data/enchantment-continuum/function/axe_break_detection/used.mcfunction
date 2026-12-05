@@ -1,0 +1,1 @@
+execute if predicate enchantment-continuum:axe_break_detection/valid_axe run function enchantment-continuum:axe_break_detection/valid_used

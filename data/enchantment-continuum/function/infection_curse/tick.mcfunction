@@ -1,0 +1,1 @@
+execute as @e[distance=..15] at @s run function enchantment-continuum:infection_curse/random

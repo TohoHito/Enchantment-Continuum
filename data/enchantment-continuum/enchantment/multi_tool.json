@@ -1,0 +1,36 @@
+{
+    "description":{
+        "type":"translatable",
+        "translate":"enchantment.enchantment-continuum.multi_tool",
+        "fallback":"Multi-tool"
+    },
+    "supported_items":"#enchantment-continuum:enchantable/multi_tool",
+    "primary_items":"#enchantment-continuum:enchantable/multi_tool_primary",
+    "exclusive_set":"#enchantment-continuum:exclusive_set/efficiency",
+    "weight":2,
+    "max_level":5,
+    "min_cost":{
+        "base":1,
+        "per_level_above_first":10
+    },
+    "max_cost":{
+        "base":51,
+        "per_level_above_first":10
+    },
+    "anvil_cost":2,
+    "slots":["mainhand"],
+    "effects":{
+        "attributes":[
+            {
+                "attribute":"minecraft:block_break_speed",
+                "id":"enchantment-continuum:multi_tool",
+                "operation":"add_value",
+                "amount":{
+                    "type":"minecraft:linear",
+                    "base":0.5,
+                    "per_level_above_first":0.5
+                }
+            }
+        ]
+    }
+}

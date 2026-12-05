@@ -1,0 +1,1 @@
+$scoreboard players set @s enchantment-continuum_tmp2 $(ender_escape_attempt_time)

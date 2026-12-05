@@ -1,0 +1,1 @@
+$execute as @e[type=minecraft:lightning_bolt] at @s if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:type_specific/lightning":{,"entity_struck":{"nbt":{"UUID":$(UUID)}}}}} run return 1

@@ -1,0 +1,1 @@
+$return run execute if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"$(slot).$(index)":{"predicates":{"minecraft:enchantments":[{"enchantments":"enchantment-continuum:self_regeneration"}]}}}}}

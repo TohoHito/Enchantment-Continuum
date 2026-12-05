@@ -1,0 +1,9 @@
+{
+    "replace":false,
+    "values":[
+        "minecraft:flame",
+        "enchantment-continuum:frost",
+        "enchantment-continuum:voltage",
+        "enchantment-continuum:torch_launcher"
+    ]
+}

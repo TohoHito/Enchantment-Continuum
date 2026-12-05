@@ -1,0 +1,1 @@
+tag @s add enchantment-continuum_torch_launcher_arrow

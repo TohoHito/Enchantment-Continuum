@@ -1,0 +1,1 @@
+$data modify storage enchantment-continuum:player_data "$(UUID)"."smelting_touch"."enabled" set value 0

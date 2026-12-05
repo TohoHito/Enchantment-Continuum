@@ -1,0 +1,1 @@
+execute if score @s enchantment-continuum_bow_charge matches 30 run function enchantment-continuum:bonus_draw/indicator

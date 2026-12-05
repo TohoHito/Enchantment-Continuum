@@ -1,0 +1,3 @@
+scoreboard players remove @s enchantment-continuum_charging 1
+execute if score @s enchantment-continuum_charging matches ..0 run function enchantment-continuum:charging/remove
+execute unless predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"armor.chest":{"predicates":{"minecraft:enchantments":[{"enchantments":"enchantment-continuum:charging"}]}}}}} run function enchantment-continuum:charging/remove

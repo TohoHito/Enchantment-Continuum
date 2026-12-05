@@ -1,0 +1,9 @@
+{
+    "replace":false,
+    "values":[
+        "enchantment-continuum:apollo",
+        "enchantment-continuum:floating",
+        "enchantment-continuum:rabbit_jumper",
+        "enchantment-continuum:restitution"
+    ]
+}

@@ -1,0 +1,1 @@
+$data modify entity @s "data"."enchantment-continuum"."electric_aspect" append value {"time":$(time),"damage":3}

@@ -1,0 +1,2 @@
+function enchantment-continuum:electric_aspect/non_player_macro
+execute unless data entity @s[tag=enchantment-continuum_electric_aspect_damage] "data"."enchantment-continuum"."electric_aspect"[0] run tag @s remove enchantment-continuum_electric_aspect

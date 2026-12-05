@@ -1,0 +1,2 @@
+function enchantment-continuum:charging/tick_macro with entity @s
+execute if entity @s[tag=enchantment-continuum_charging] run particle minecraft:instant_effect{"power":1,"color":[0.6,0.9,1]} ~ ~1 ~ 0.25 0.25 0.25 30 3

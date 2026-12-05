@@ -1,0 +1,1 @@
+$kill @e[type=marker,tag=enchantment-continuum_felling_marker,tag=enchantment-continuum_id_$(task_id)]

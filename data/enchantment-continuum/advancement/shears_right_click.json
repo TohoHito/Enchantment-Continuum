@@ -1,0 +1,18 @@
+{
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:item_used_on_block",
+            "conditions":{
+                "location":{
+                    "type":"minecraft:match_tool",
+                    "predicate":{
+                        "items":"minecraft:shears"
+                    }
+                }
+            }
+        }
+    },
+    "rewards":{
+        "function":"enchantment-continuum:generic/shears_right_click"
+    }
+}

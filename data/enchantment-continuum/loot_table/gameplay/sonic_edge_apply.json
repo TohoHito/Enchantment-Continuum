@@ -1,0 +1,19 @@
+{
+    "pools":[
+        {
+            "entries":[
+                {
+                    "type":"minecraft:item",
+                    "name":"minecraft:book"
+                }
+            ],
+            "rolls":1
+        }
+    ],
+    "modifier":[
+        {
+            "type":"minecraft:enchant_randomly",
+            "options":"enchantment-continuum:sonic_edge"
+        }
+    ]
+}

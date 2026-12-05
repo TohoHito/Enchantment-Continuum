@@ -1,0 +1,1 @@
+summon minecraft:marker ~ ~ ~ {"Tags":["enchantment-continuum_pollution_curse_biome_core"]}

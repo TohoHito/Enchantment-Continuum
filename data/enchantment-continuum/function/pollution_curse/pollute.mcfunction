@@ -1,0 +1,1 @@
+function enchantment-continuum:pollution_curse/polluter/generate

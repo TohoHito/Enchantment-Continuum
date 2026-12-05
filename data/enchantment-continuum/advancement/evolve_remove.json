@@ -1,0 +1,23 @@
+{
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:inventory_changed",
+            "conditions":{
+                "items":[
+                    {
+                        "predicates":{
+                            "minecraft:custom_data":{
+                                "enchantment-continuum":{
+                                    "evolve":{}
+                                }
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "rewards":{
+        "function":"enchantment-continuum:evolve/remove"
+    }
+}

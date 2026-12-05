@@ -1,0 +1,7 @@
+summon minecraft:armor_stand ~ ~ ~ {"Tags":["enchantment-continuum_self_regeneration_level_get"],Invisible:true,Marker:true}
+$item replace entity @n[type=minecraft:armor_stand,tag=enchantment-continuum_self_regeneration_level_get] weapon.mainhand from entity @s $(slot).$(index)
+data modify storage enchantment-continuum:tmp "self_regeneration"."level" set from entity @n[type=minecraft:armor_stand,tag=enchantment-continuum_self_regeneration_level_get] "equipment"."mainhand"."components"."minecraft:enchantments"."enchantment-continuum:self_regeneration"
+data modify storage enchantment-continuum:tmp "self_regeneration"."damage" set value 0
+execute if data entity @n[type=minecraft:armor_stand,tag=enchantment-continuum_self_regeneration_level_get] "equipment"."mainhand"."components"."minecraft:damage" run data modify storage enchantment-continuum:tmp "self_regeneration"."damage" set from entity @n[type=minecraft:armor_stand,tag=enchantment-continuum_self_regeneration_level_get] "equipment"."mainhand"."components"."minecraft:damage"
+execute store result score @s enchantment-continuum_tmp3 run data get entity @n[type=minecraft:armor_stand,tag=enchantment-continuum_self_regeneration_level_get] "equipment"."mainhand"."components"."minecraft:custom_data"."enchantment-continuum"."self_regeneration"."last_repair"
+execute store success storage enchantment-continuum:tmp "self_regeneration"."success" int 1 run kill @e[type=minecraft:armor_stand,tag=enchantment-continuum_self_regeneration_level_get]

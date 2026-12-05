@@ -1,0 +1,3 @@
+execute store success score @s enchantment-continuum_tmp3 run function enchantment-continuum:generic/scan/scan {"predicate":{"predicates":{"minecraft:enchantments":[{"enchantments":"enchantment-continuum:ender_quiver"}]}},"predicate_not":{"predicates":{"minecraft:custom_data":{"enchantment-continuum":{"ender_quiver":{}}}}}}
+execute if score @s enchantment-continuum_tmp3 matches 1 run function enchantment-continuum:ender_quiver/enchant_modify with storage enchantment-continuum:tmp "scan"."result"
+advancement revoke @s only enchantment-continuum:ender_quiver_enchant

@@ -1,0 +1,23 @@
+{
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:inventory_changed",
+            "conditions":{
+                "items":[
+                    {
+                        "predicates":{
+                            "minecraft:enchantments":[
+                                {
+                                    "enchantments":"enchantment-continuum:quick_draw"
+                               }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "rewards":{
+        "function":"enchantment-continuum:quick_draw/enchant"
+    }
+}

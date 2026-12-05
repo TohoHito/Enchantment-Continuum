@@ -1,0 +1,1 @@
+scoreboard players reset @s enchantment-continuum_recovery_damage_count

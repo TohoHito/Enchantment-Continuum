@@ -1,0 +1,1 @@
+$damage @s $(damage) enchantment-continuum:indirect_magic_bypasses_cooldown by @n[nbt={"UUID":$(UUID)}] 

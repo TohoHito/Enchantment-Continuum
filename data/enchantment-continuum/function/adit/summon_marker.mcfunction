@@ -1,0 +1,2 @@
+$summon minecraft:marker $(pos_cast_x) $(pos_cast_y) $(pos_cast_z) {"Tags":["enchantment-continuum_adit_marker"],"data":{"enchantment-continuum":{"adit":{"Owner":$(UUID)}}}}
+tag @s add enchantment-continuum_adit_break

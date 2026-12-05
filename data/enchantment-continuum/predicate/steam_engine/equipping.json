@@ -1,0 +1,17 @@
+{
+    "type":"entity_properties",
+    "entity":"this",
+    "predicate":{
+        "slots":{
+            "armor.legs":{
+                "predicates":{
+                    "minecraft:enchantments":[
+                        {
+                            "enchantments":"enchantment-continuum:steam_engine"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

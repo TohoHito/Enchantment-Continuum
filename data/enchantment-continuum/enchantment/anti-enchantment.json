@@ -1,0 +1,33 @@
+{
+    "description":{
+        "type":"translatable",
+        "translate":"enchantment.enchantment-continuum.anti-enchantment",
+        "fallback":"Anti-Enchantment",
+        "color":"aqua"
+    },
+    "supported_items":"#minecraft:enchantable/melee_weapon",
+    "weight":2,
+    "max_level":1,
+    "min_cost":{
+        "base":10,
+        "per_level_above_first":0
+    },
+    "max_cost":{
+        "base":25,
+        "per_level_above_first":0
+    },
+    "anvil_cost":4,
+    "slots":["mainhand"],
+    "effects":{
+        "minecraft:post_attack":[
+            {
+                "affected":"victim",
+                "enchanted":"attacker",
+                "effect":{
+                    "type":"minecraft:run_function",
+                    "function":"enchantment-continuum:anti-enchantment/post_attack"
+                }
+            }
+        ]
+    }
+}

@@ -1,0 +1,2 @@
+$execute store result score @s enchantment-continuum_tmp3 run data get storage enchantment-continuum:player_data "$(UUID)"."pollution_curse"."enabled"
+execute if score @s enchantment-continuum_tmp3 matches 1 if predicate {"type":"minecraft:random_chance","chance":0.015625} run function enchantment-continuum:pollution_curse/pollute

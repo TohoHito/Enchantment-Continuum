@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:magic",
+    "minecraft:indirect_magic",
+    "minecraft:sonic_boom",
+    "minecraft:thorns",
+    "enchantment-continuum:indirect_magic_bypasses_cooldown",
+    "enchantment-continuum:sonic_boom_bypasses_cooldown"
+  ]
+}

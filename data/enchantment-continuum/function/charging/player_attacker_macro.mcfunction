@@ -1,0 +1,1 @@
+$data modify storage enchantment-continuum:player_data "$(UUID)"."electric_aspect" append value {"damage":1,"time":$(time)}

@@ -1,0 +1,1 @@
+function enchantment-continuum:pollution_curse/enchantment/post_attack_macro with entity @s

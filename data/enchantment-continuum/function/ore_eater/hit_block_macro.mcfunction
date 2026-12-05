@@ -1,0 +1,2 @@
+$data modify storage enchantment-continuum:player_data "$(UUID)"."ore_eater"."enabled" set value 0
+$execute if block ~ ~ ~ #enchantment-continuum:ores run data modify storage enchantment-continuum:player_data "$(UUID)"."ore_eater"."enabled" set value 1

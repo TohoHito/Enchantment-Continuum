@@ -1,0 +1,1 @@
+execute if predicate enchantment-continuum:shovel_break_detection/valid_shovel run function enchantment-continuum:shovel_break_detection/valid_used

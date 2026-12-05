@@ -1,0 +1,3 @@
+advancement revoke @s only enchantment-continuum:evolve_applier_enchant
+execute store success score @s enchantment-continuum_tmp3 run function enchantment-continuum:generic/scan/scan {"predicate":{"predicates":{"minecraft:enchantments":[{"enchantments":"enchantment-continuum:evolve_applier"}]}},"predicate_not":{"predicates":{"minecraft:custom_data":{"enchantment-continuum":{"evolve_applier":{}}}}}}
+execute if score @s enchantment-continuum_tmp3 matches 1 run function enchantment-continuum:evolve/applier/enchant_modify with storage enchantment-continuum:tmp "scan"."result"

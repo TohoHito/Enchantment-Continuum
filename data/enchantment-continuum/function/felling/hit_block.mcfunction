@@ -1,0 +1,1 @@
+function enchantment-continuum:felling/hit_block_macro with entity @s

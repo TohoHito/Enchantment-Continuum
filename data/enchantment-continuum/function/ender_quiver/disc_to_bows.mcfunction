@@ -1,0 +1,4 @@
+summon minecraft:armor_stand ~ ~ ~ {"Tags":["enchantment-continuum_ender_quiver_disc_to_bows_armor_stand"],"Marker":true,"Invisible":true}
+$data modify entity @n[type=minecraft:armor_stand,tag=enchantment-continuum_ender_quiver_disc_to_bows_armor_stand] "equipment"."mainhand" set from storage enchantment-continuum:data "ender_quiver"."bows_items"."$(id)"
+$item replace entity @s weapon.$(hand) from entity @n[type=minecraft:armor_stand,tag=enchantment-continuum_ender_quiver_disc_to_bows_armor_stand] weapon.mainhand
+kill @e[type=minecraft:armor_stand,tag=enchantment-continuum_ender_quiver_disc_to_bows_armor_stand]

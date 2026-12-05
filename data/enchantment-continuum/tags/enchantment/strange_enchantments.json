@@ -1,0 +1,11 @@
+{
+    "replace":false,
+    "values":[
+        "enchantment-continuum:charging",
+        "enchantment-continuum:hyper_pumpkin",
+        "enchantment-continuum:mob_miner",
+        "enchantment-continuum:wither_aspect",
+        "enchantment-continuum:sonic_edge",
+        "enchantment-continuum:ender_escape"
+    ]
+}

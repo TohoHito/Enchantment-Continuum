@@ -1,0 +1,27 @@
+{
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:inventory_changed",
+            "conditions":{
+                "items":[
+                    {
+                        "items":"minecraft:diamond",
+                        "count":{
+                            "min":9
+                        },
+                        "predicates":{
+                            "minecraft:custom_data":{
+                                "enchantment-continuum":{
+                                    "compression":{}
+                                }
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "rewards":{
+        "function":"enchantment-continuum:compression/compressing/diamond"
+    }
+}

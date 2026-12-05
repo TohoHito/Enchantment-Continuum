@@ -1,0 +1,1 @@
+function enchantment-continuum:panning/hit_block_macro with entity @s

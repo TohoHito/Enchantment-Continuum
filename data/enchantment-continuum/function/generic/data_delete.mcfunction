@@ -1,0 +1,1 @@
+execute if entity @s[tag=enchantment-continuum_ore_miner,predicate=!enchantment-continuum:ore_miner/has_valid_pickaxe] run function enchantment-continuum:ore_miner/data_delete

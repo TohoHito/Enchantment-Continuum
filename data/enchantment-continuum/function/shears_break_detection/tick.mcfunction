@@ -1,0 +1,1 @@
+execute if score @s enchantment-continuum_shears matches 1.. run function enchantment-continuum:shears_break_detection/shears

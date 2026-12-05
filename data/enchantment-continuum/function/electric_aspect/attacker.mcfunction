@@ -1,0 +1,2 @@
+execute if data entity @s "SelectedItem" run data modify storage enchantment-continuum:tmp "electric_aspect"."level" set from entity @s "SelectedItem"."components"."minecraft:enchantments"."enchantment-continuum:electric_aspect"
+execute if data entity @s "equipment"."mainhand" run data modify storage enchantment-continuum:tmp "electric_aspect"."level" set from entity @s "equipment"."mainhand"."components"."minecraft:enchantments"."enchantment-continuum:electric_aspect"

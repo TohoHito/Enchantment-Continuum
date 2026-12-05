@@ -1,0 +1,1 @@
+function enchantment-continuum:panning/post_attack_macro with entity @s

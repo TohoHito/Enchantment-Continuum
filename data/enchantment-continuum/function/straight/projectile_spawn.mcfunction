@@ -1,0 +1,1 @@
+execute store result score @s enchantment-continuum_straight on origin at @s run function enchantment-continuum:straight/get_level_multiplied

@@ -1,0 +1,35 @@
+{
+    "parent":"enchantment-continuum:enchantment-continuum/root",
+    "display":{
+        "title":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.curse.title",
+            "fallback":"Dream of All the Minecrafter"
+        },
+        "description":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.curse.description",
+            "fallback":"Offer an Over Enchantment"
+        },
+        "show_toast":true,
+        "announce_to_chat":true,
+        "frame":"task",
+        "icon":"minecraft:lectern"
+    },
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:villager_trade",
+            "conditions":{
+                "item":{
+                    "predicates":{
+                        "minecraft:stored_enchantments":[
+                            {
+                                "enchantments":"#enchantment-continuum:over_enchantments"
+                            }
+                        ]
+                    }
+                }
+            }
+        }
+    }
+}

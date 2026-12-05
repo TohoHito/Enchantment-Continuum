@@ -1,0 +1,22 @@
+{
+    "replace":false,
+    "values":[
+        "#minecraft:coal_ores",
+        "#minecraft:copper_ores",
+        "#minecraft:iron_ores",
+        "#minecraft:gold_ores",
+        "#minecraft:diamond_ores",
+        "#minecraft:redstone_ores",
+        "#minecraft:lapis_ores",
+        "minecraft:nether_quartz_ore",
+        "minecraft:gilded_blackstone",
+        "minecraft:ancient_debris",
+        "minecraft:raw_copper_block",
+        "minecraft:raw_iron_block",
+        "minecraft:raw_gold_block",
+        "minecraft:amethyst_cluster",
+        "minecraft:large_amethyst_bud",
+        "minecraft:medium_amethyst_bud",
+        "minecraft:small_amethyst_bud"
+    ]
+}

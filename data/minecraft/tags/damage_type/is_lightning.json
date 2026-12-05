@@ -1,0 +1,7 @@
+{
+    "replace":false,
+    "values":[
+        "minecraft:lightning_bolt",
+        "enchantment-continuum:lightning_bolt_bypasses_cooldown"
+    ]
+}

@@ -1,0 +1,3 @@
+execute if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"armor.chest":{"predicates":{"minecraft:damage":{"durability":{"min":2}},"minecraft:enchantments":[{"enchantments":"enchantment-continuum:iron_wing"}]}}}}} run function enchantment-continuum:iron_wing/apply_attribute
+execute unless predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"armor.chest":{"predicates":{"minecraft:damage":{"durability":{"min":2}},"minecraft:enchantments":[{"enchantments":"enchantment-continuum:iron_wing"}]}}}}} run function enchantment-continuum:iron_wing/remove_attribute
+advancement revoke @s only enchantment-continuum:iron_wing_inventory_changed

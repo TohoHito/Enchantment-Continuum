@@ -1,0 +1,1 @@
+$item modify entity @s inventory.$(slot_num) enchantment-continuum:apply_infection

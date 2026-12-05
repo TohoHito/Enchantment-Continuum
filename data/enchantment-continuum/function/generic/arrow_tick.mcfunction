@@ -1,0 +1,2 @@
+execute if entity @s[tag=enchantment-continuum_frost] run function enchantment-continuum:frost/tick
+execute if entity @s[scores={enchantment-continuum_straight=1..}] run function enchantment-continuum:straight/tick

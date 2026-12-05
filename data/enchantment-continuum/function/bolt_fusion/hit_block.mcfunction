@@ -1,0 +1,1 @@
+data modify entity @s "pickup" set value 2

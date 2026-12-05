@@ -1,0 +1,1 @@
+give @s minecraft:gold_nugget 1

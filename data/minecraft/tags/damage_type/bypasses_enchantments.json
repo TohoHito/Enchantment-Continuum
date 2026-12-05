@@ -1,0 +1,7 @@
+{
+  "values": [
+    "minecraft:sonic_boom",
+    "enchantment-continuum:sonic_boom_bypasses_cooldown",
+    "enchantment-continuum:cooldown_resetter"
+  ]
+}

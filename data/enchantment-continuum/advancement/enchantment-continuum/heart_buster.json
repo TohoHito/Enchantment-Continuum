@@ -1,0 +1,24 @@
+{
+    "parent":"enchantment-continuum:enchantment-continuum/root",
+    "display":{
+        "title":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.heart_buster.title",
+            "fallback":"Heart Stroke"
+        },
+        "description":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.heart_buster.description",
+            "fallback":"Blast a Creaking Heart with Heart Buster enchantment"
+        },
+        "show_toast":true,
+        "announce_to_chat":true,
+        "frame":"task",
+        "icon":"minecraft:creaking_heart"
+    },
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:impossible"
+        }
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "replace":false,
+    "values":[
+        "enchantment-continuum:gigas",
+        "enchantment-continuum:steam_engine",
+        "enchantment-continuum:juggernaut",
+        "enchantment-continuum:rage",
+        "enchantment-continuum:recovery",
+        "enchantment-continuum:air_leap",
+        "enchantment-continuum:ender_escape"
+    ]
+}

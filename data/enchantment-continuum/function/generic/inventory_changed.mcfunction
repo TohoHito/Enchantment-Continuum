@@ -1,0 +1,1 @@
+advancement revoke @s only enchantment-continuum:inventory_changed

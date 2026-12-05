@@ -1,0 +1,9 @@
+{
+    "replace":false,
+    "values":[
+        "minecraft:fall",
+        "minecraft:ender_pearl",
+        "minecraft:stalagmite",
+        "enchantment-continuum:fall_bypasses_cooldown"
+    ]
+}

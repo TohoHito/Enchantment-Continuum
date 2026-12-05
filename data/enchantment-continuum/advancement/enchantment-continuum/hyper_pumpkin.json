@@ -1,0 +1,37 @@
+{
+    "parent":"enchantment-continuum:enchantment-continuum/strange_enchantments",
+    "display":{
+        "title":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.hyper_pumpkin.title",
+            "fallback":"She started bawling, asking if this food was made by crushing her precious friends from her garden."
+        },
+        "description":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.hyper_pumpkin.description",
+            "fallback":"Stuff Books in your bag and Carve numerous Pumpkins"
+        },
+        "show_toast":true,
+        "announce_to_chat":true,
+        "frame":"goal",
+        "icon":"minecraft:carved_pumpkin"
+    },
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:inventory_changed",
+            "conditions":{
+                "items":[
+                    {
+                        "predicates":{
+                            "minecraft:stored_enchantments":[
+                                {
+                                    "enchantments":"enchantment-continuum:hyper_pumpkin"
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    }
+}

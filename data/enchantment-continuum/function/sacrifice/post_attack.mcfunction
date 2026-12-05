@@ -1,0 +1,3 @@
+tag @s add enchantment-continuum_attribute_set
+tag @s add enchantment-continuum_sacrifice_tick
+execute if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"armor.*":{"predicates":{"minecraft:enchantments":[{"enchantments":"enchantment-continuum:magic_protection"}]}}}}} run advancement grant @s only enchantment-continuum:enchantment-continuum/sacrifice_recoil_control

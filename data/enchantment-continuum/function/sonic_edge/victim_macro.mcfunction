@@ -1,0 +1,1 @@
+$damage @s $(damage) enchantment-continuum:sonic_boom_bypasses_cooldown by @n[nbt={"UUID":$(UUID)}] 

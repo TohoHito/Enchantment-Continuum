@@ -1,0 +1,9 @@
+{
+    "replace":false,
+    "values":[
+        "enchantment-continuum:smelting_touch",
+        "enchantment-continuum:magnet",
+        "enchantment-continuum:pollution_curse",
+        "enchantment-continuum:panning"
+    ]
+}

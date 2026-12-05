@@ -1,0 +1,2 @@
+scoreboard players remove @s enchantment-continuum_recovery_damage_count 5
+execute if score @s enchantment-continuum_recovery_damage_count matches ..0 run scoreboard players set @s enchantment-continuum_recovery_damage_count 0

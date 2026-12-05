@@ -1,0 +1,54 @@
+{
+    "parent":"enchantment-continuum:enchantment-continuum/root",
+    "display":{
+        "title":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.sacrifice_recoil.title",
+            "fallback":"You were damaged by the Recoil!"
+        },
+        "description":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.sacrifice_recoil.description",
+            "fallback":"Get a Sacrifice enchanted item"
+        },
+        "show_toast":true,
+        "announce_to_chat":true,
+        "frame":"task",
+        "icon":"minecraft:iron_sword"
+    },
+    "criteria":{
+        "not_book":{
+            "trigger":"minecraft:inventory_changed",
+            "conditions":{
+                "items":[
+                    {
+                        "predicates":{
+                            "minecraft:enchantments":[
+                                {
+                                    "enchantments":"enchantment-continuum:sacrifice"
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        "book":{
+            "trigger":"minecraft:inventory_changed",
+            "conditions":{
+                "items":[
+                    {
+                        "predicates":{
+                            "minecraft:stored_enchantments":[
+                                {
+                                    "enchantments":"enchantment-continuum:sacrifice"
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "requirements":[["not_book","book"]]
+}

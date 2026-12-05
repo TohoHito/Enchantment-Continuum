@@ -1,0 +1,5 @@
+execute if entity @s[tag=!enchantment-continuum_air_leap_do_jump] if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"flags":{"is_on_ground":true}}} run function enchantment-continuum:air_leap/ground_data_set
+execute if entity @s[tag=enchantment-continuum_air_leap_do_jump] if data entity @s "equipment"."feet"."components"."minecraft:enchantments"."enchantment-continuum:floating" run function enchantment-continuum:floating/tick
+execute if entity @s[tag=enchantment-continuum_air_leap_do_jump] run tag @s remove enchantment-continuum_air_leap_do_jump
+execute if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:type_specific/player":{"input":{"jump":true}}}} run tag @s remove enchantment-continuum_air_leap_can_jump
+execute if entity @s[tag=!enchantment-continuum_air_leap_cooldown] if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:type_specific/player":{"input":{"jump":false}},"flags":{"is_on_ground":false}}} run tag @s add enchantment-continuum_air_leap_can_jump

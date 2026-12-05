@@ -1,0 +1,1 @@
+$time of enchantment-continuum:gametime set $(time)

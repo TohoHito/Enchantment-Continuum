@@ -1,0 +1,12 @@
+{
+    "replace":false,
+    "values":[
+        "enchantment-continuum:ore_miner",
+        "enchantment-continuum:smelting_touch",
+        "enchantment-continuum:magnet",
+        "enchantment-continuum:compression",
+        "enchantment-continuum:adit",
+        "enchantment-continuum:pollution_curse",
+        "enchantment-continuum:ore_eater"
+    ]
+}

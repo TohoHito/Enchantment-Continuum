@@ -1,0 +1,2 @@
+execute store result score @s enchantment-continuum_tmp2 run data get entity @s "Rotation".[1]
+execute if score @s enchantment-continuum_tmp2 matches -45..45 run function enchantment-continuum:adit/level1_setting

@@ -1,0 +1,1 @@
+kill @e[tag=enchantment-continuum_self_regeneration_level_get,type=minecraft:armor_stand]

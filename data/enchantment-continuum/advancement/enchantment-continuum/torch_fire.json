@@ -1,0 +1,28 @@
+{
+    "parent":"enchantment-continuum:enchantment-continuum/arrow_converter",
+    "display":{
+        "title":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.torch_fire.title",
+            "fallback":"Torches are Hot"
+        },
+        "description":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.torch_fire.description",
+            "fallback":"Burn anyone with Torch Converted arrow"
+        },
+        "show_toast":true,
+        "announce_to_chat":true,
+        "hidden":true,
+        "frame":"challenge",
+        "icon":"minecraft:torch"
+    },
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:impossible"
+        }
+    },
+    "rewards":{
+        "experience":100
+    }
+}

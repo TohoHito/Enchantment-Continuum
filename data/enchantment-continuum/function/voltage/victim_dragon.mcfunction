@@ -1,0 +1,1 @@
+execute as @n[type=minecraft:ender_dragon] run function enchantment-continuum:voltage/victim

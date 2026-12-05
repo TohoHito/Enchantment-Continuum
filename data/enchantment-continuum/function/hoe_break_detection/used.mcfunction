@@ -1,0 +1,1 @@
+execute if predicate enchantment-continuum:hoe_break_detection/valid_hoe run function enchantment-continuum:hoe_break_detection/valid_used

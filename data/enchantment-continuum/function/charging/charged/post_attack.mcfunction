@@ -1,0 +1,1 @@
+data modify storage enchantment-continuum:tmp "charging"."UUID" set from entity @s "UUID"

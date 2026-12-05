@@ -1,0 +1,3 @@
+tag @s remove enchantment-continuum_adit_damage
+execute as @e[type=minecraft:marker,tag=enchantment-continuum_adit_break_marker0] at @s if block ~ ~ ~ #minecraft:mineable/pickaxe unless block ~ ~ ~ #enchantment-continuum:adit_blacklist run function enchantment-continuum:adit/tick_level2_marker0_execute with storage enchantment-continuum:tmp "adit"
+kill @e[type=minecraft:marker,tag=enchantment-continuum_adit_break_marker0]

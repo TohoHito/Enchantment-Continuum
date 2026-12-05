@@ -1,0 +1,24 @@
+{
+    "parent":"enchantment-continuum:enchantment-continuum/root",
+    "display":{
+        "title":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.stol.title",
+            "fallback":"STOL"
+        },
+        "description":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.stol.description",
+            "fallback":"Catapult line pressure nominal. Launch path clear. You are cleared for Takeoff!"
+        },
+        "show_toast":true,
+        "announce_to_chat":true,
+        "frame":"goal",
+        "icon":"minecraft:firework_rocket"
+    },
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:impossible"
+        }
+    }
+}

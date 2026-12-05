@@ -1,0 +1,1 @@
+function enchantment-continuum:magnet/post_attack_macro with entity @s

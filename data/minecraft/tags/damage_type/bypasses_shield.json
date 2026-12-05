@@ -1,0 +1,18 @@
+{
+    "replace":false,
+    "values":[
+        "#minecraft:bypasses_armor",
+        "minecraft:cactus",
+        "minecraft:campfire",
+        "minecraft:dry_out",
+        "minecraft:falling_anvil",
+        "minecraft:falling_stalactite",
+        "minecraft:hot_floor",
+        "minecraft:in_fire",
+        "minecraft:lava",
+        "minecraft:lightning_bolt",
+        "minecraft:sweet_berry_bush",
+        "enchantment-continuum:lightning_bolt_bypasses_cooldown",
+        "enchantment-continuum:cooldown_resetter"
+    ]
+}

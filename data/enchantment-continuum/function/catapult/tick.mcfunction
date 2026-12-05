@@ -1,0 +1,3 @@
+execute if entity @s[tag=enchantment-continuum_catapult_launch] run function enchantment-continuum:catapult/set_cooldown
+execute if predicate enchantment-continuum:generic/is_fall_flying if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"flags":{"is_sprinting":true}}} if entity @s[tag=!enchantment-continuum_catapult_cooldown] run function enchantment-continuum:catapult/launch
+execute if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"flags":{"is_on_ground":true}}} run tag @s remove enchantment-continuum_catapult_cooldown

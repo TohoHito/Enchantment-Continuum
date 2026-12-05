@@ -1,0 +1,2 @@
+$data modify storage enchantment-continuum:data "felling"."tasks"."$(task_id)"."tool" set from entity @s "SelectedItem"
+$data modify storage enchantment-continuum:data "felling"."tasks"."$(task_id)"."UUID" set from entity @s "UUID"

@@ -1,0 +1,30 @@
+{
+    "description":{
+        "type":"translatable",
+        "translate":"enchantment.enchantment-continuum.karate",
+        "fallback":"Karate"
+    },
+    "supported_items":"#minecraft:enchantable/head_armor",
+    "weight":3,
+    "max_level":1,
+    "min_cost":{
+        "base":30,
+        "per_level_above_first":0
+    },
+    "max_cost":{
+        "base":50,
+        "per_level_above_first":0
+    },
+    "anvil_cost":4,
+    "slots":["head"],
+    "effects":{
+        "minecraft:tick":[
+            {
+                "effect":{
+                    "type":"minecraft:run_function",
+                    "function":"enchantment-continuum:karate/tick"
+                }
+            }
+        ]
+    }
+}

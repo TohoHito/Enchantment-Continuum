@@ -1,0 +1,43 @@
+{
+    "parent":"enchantment-continuum:enchantment-continuum/root",
+    "display":{
+        "title":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.muscle.title",
+            "fallback":"The Best Defense is a Good Offense"
+        },
+        "description":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.muscle.description",
+            "fallback":"Equip a Muscle enchanted item"
+        },
+        "show_toast":true,
+        "announce_to_chat":true,
+        "frame":"task",
+        "icon":"minecraft:chainmail_chestplate"
+    },
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:inventory_changed",
+            "conditions":{
+                "player":{
+                    "type":"minecraft:entity_properties",
+                    "entity":"this",
+                    "predicate":{
+                        "slots":{
+                            "armor.*":{
+                                "predicates":{
+                                    "minecraft:enchantments":[
+                                        {
+                                            "enchantments":"enchantment-continuum:muscle"
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

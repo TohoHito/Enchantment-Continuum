@@ -1,0 +1,1 @@
+execute as @e[type=minecraft:marker,tag=enchantment-continuum_pollution_curse_wart_marker] at @s run function enchantment-continuum:pollution_curse/warts/die

@@ -1,0 +1,1 @@
+execute on origin if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"flags":{"is_sneaking":false}}} run tag @s add enchantment-continuum_blowback

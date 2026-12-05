@@ -1,0 +1,10 @@
+{
+    "replace":false,
+    "values":[
+        "enchantment-continuum:indirect_magic_bypasses_cooldown",
+        "enchantment-continuum:lightning_bolt_bypasses_cooldown",
+        "enchantment-continuum:fall_bypasses_cooldown",
+        "enchantment-continuum:sonic_boom_bypasses_cooldown",
+        "enchantment-continuum:cooldown_resetter"
+    ]
+}

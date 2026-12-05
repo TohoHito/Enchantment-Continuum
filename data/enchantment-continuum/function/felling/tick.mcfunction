@@ -1,0 +1,1 @@
+execute as @e[type=minecraft:marker,tag=enchantment-continuum_felling_origin] at @s run function enchantment-continuum:felling/origin_tick

@@ -1,0 +1,1 @@
+$item modify entity @s $(slot).$(index) {"type":"minecraft:set_enchantments","enchantments":{"enchantment-continuum:evolve":1,"enchantment-continuum:evolve_applier":0}}

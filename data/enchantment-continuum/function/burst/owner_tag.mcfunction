@@ -1,0 +1,1 @@
+$tag @n[nbt={"UUID":$(UUID)}] add enchantment-continuum_burst_owner

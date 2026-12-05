@@ -1,0 +1,22 @@
+{
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:using_item",
+            "conditions":{
+                "item":{
+                    "predicates":{
+                        "minecraft:enchantments":[
+                            {
+                                "enchantments":"#enchantment-continuum:use_bow_charge"
+                            }
+                        ]
+                    },
+                    "items":"minecraft:bow"
+                }
+            }
+        }
+    },
+    "rewards":{
+        "function":"enchantment-continuum:generic/bow_charge_use"
+    }
+}

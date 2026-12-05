@@ -1,0 +1,1 @@
+execute unless block ~ ~ ~ minecraft:nether_wart_block run function enchantment-continuum:pollution_curse/warts/die

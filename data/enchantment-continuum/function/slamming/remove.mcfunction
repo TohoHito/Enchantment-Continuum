@@ -1,0 +1,3 @@
+advancement revoke @s only enchantment-continuum:slamming_remove
+execute store success score @s enchantment-continuum_tmp3 run function enchantment-continuum:generic/scan/scan {"predicate":{"predicates":{"minecraft:custom_data":{"enchantment-continuum":{"slamming":{}}}}},"predicate_not":{"predicates":{"minecraft:enchantments":[{"enchantments":"enchantment-continuum:slamming"}]}}}
+execute if score @s enchantment-continuum_tmp3 matches 1 run function enchantment-continuum:slamming/remove_modify with storage enchantment-continuum:tmp "scan"."result"

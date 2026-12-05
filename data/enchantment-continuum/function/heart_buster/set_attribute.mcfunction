@@ -1,0 +1,1 @@
+$attribute @s minecraft:max_health modifier add enchantment-continuum:heart_buster $(attribute) add_value

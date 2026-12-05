@@ -1,0 +1,3 @@
+execute as @e[type=minecraft:marker,tag=enchantment-continuum_pollution_curse_grower_marker] at @s run function enchantment-continuum:pollution_curse/grower/random_tick
+execute as @e[type=minecraft:marker,tag=enchantment-continuum_pollution_curse_polluter_marker] at @s run function enchantment-continuum:pollution_curse/polluter/pollution_manager
+execute as @e[type=minecraft:marker,tag=enchantment-continuum_pollution_curse_biome_core] at @s run function enchantment-continuum:pollution_curse/biome_core/random_tick

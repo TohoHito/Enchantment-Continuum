@@ -1,0 +1,2 @@
+execute if block ~ ~ ~ #enchantment-continuum:logs_or_leaves if score @s enchantment-continuum_tmp1 matches 1.. run function enchantment-continuum:felling/marker_count with storage enchantment-continuum:tmp "felling"
+execute if block ~ ~ ~ #enchantment-continuum:logs_or_leaves if score @s enchantment-continuum_tmp1 matches 1.. if score @s enchantment-continuum_tmp2 <= @s enchantment-continuum_tmp3 run function enchantment-continuum:felling/marker_summon_if with storage enchantment-continuum:tmp "felling"

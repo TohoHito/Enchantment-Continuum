@@ -1,0 +1,2 @@
+execute if predicate {"type":"minecraft:random_chance","chance":0.01} if predicate enchantment-continuum:generic/has_empty_book run function enchantment-continuum:hyper_pumpkin/enchanted_book_apply
+advancement revoke @s only enchantment-continuum:hyper_pumpkin

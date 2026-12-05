@@ -1,0 +1,54 @@
+{
+    "description":{
+        "type":"translatable",
+        "translate":"enchantment.enchantment-continuum.rage",
+        "fallback":"Rage"
+    },
+    "supported_items":"#minecraft:enchantable/chest_armor",
+    "exclusive_set":"#enchantment-continuum:exclusive_set/gigas",
+    "weight":2,
+    "max_level":2,
+    "min_cost":{
+        "base":10,
+        "per_level_above_first":20
+    },
+    "max_cost":{
+        "base":60,
+        "per_level_above_first":20
+    },
+    "anvil_cost":4,
+    "slots":["chest"],
+    "effects":{
+        "post_attack":[
+            {
+                "affected":"victim",
+                "enchanted":"victim",
+                "effect":{
+                    "type":"minecraft:run_function",
+                    "function":"enchantment-continuum:rage/triggered"
+                },
+                "requirements":{
+                    "type": "inverted",
+                    "term": {
+                        "type": "minecraft:damage_source_properties",
+                        "predicate": {
+                            "direct_entity": {
+                                "slots": {
+                                    "weapon.mainhand": {
+                                        "predicates": {
+                                            "minecraft:enchantments": [
+                                                {
+                                                    "enchantments": "enchantment-continuum:anti-enchantment"
+                                                }
+                                            ]
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        ]
+    }
+}

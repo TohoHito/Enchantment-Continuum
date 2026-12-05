@@ -1,0 +1,1 @@
+execute if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"flags":{"is_sneaking":false}}} run function enchantment-continuum:adit/break_block_macro with entity @s

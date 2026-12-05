@@ -1,0 +1,10 @@
+{
+    "replace":false,
+    "values":[
+        "enchantment-continuum:undead_curse",
+        "enchantment-continuum:infection_curse",
+        "enchantment-continuum:poor_catch_curse",
+        "enchantment-continuum:fetter_curse",
+        "enchantment-continuum:pollution_curse"
+    ]
+}

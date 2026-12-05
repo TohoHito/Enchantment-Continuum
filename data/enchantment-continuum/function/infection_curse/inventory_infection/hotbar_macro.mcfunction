@@ -1,0 +1,1 @@
+$item modify entity @s hotbar.$(slot_num) enchantment-continuum:apply_infection

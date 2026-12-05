@@ -1,0 +1,12 @@
+{
+    "replace":false,
+    "values":[
+        "minecraft:power",
+        "minecraft:piercing",
+        "minecraft:multishot",
+        "enchantment-continuum:armor_piercing",
+        "enchantment-continuum:silver_bolt",
+        "enchantment-continuum:verocity",
+        "enchantment-continuum:bolt_fusion"
+    ]
+}

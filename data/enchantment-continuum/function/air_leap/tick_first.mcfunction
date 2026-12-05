@@ -1,0 +1,1 @@
+execute if entity @s[tag=enchantment-continuum_air_leap_can_jump] if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:type_specific/player":{"input":{"jump":true}}}} run function enchantment-continuum:air_leap/jump_data_set

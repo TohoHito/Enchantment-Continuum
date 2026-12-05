@@ -1,0 +1,27 @@
+{
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:inventory_changed",
+            "conditions":{
+                "items":[
+                    {
+                        "items":"minecraft:redstone",
+                        "count":{
+                            "min":9
+                        },
+                        "predicates":{
+                            "minecraft:custom_data":{
+                                "enchantment-continuum":{
+                                    "compression":{}
+                                }
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "rewards":{
+        "function":"enchantment-continuum:compression/compressing/redstone"
+    }
+}

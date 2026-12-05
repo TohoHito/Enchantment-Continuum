@@ -1,0 +1,2 @@
+scoreboard players remove @s enchantment-continuum_quick_draw_cooldown 1
+execute if score @s enchantment-continuum_quick_draw_cooldown matches ..0 run function enchantment-continuum:quick_draw/cooldown_reset

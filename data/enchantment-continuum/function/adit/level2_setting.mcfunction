@@ -1,0 +1,7 @@
+tag @s add enchantment-continuum_adit_level2
+execute if score @s enchantment-continuum_tmp1 matches -45..44 if score @s enchantment-continuum_tmp2 matches -45..45 as @n[type=minecraft:marker,tag=enchantment-continuum_adit_execute_marker] at @s run function enchantment-continuum:adit/level2_setting_execute_z
+execute if score @s enchantment-continuum_tmp1 matches 135.. if score @s enchantment-continuum_tmp2 matches -45..45 as @n[type=minecraft:marker,tag=enchantment-continuum_adit_execute_marker] at @s run function enchantment-continuum:adit/level2_setting_execute_z
+execute if score @s enchantment-continuum_tmp1 matches ..-134 if score @s enchantment-continuum_tmp2 matches -45..45 as @n[type=minecraft:marker,tag=enchantment-continuum_adit_execute_marker] at @s run function enchantment-continuum:adit/level2_setting_execute_z
+execute if score @s enchantment-continuum_tmp1 matches 45..134 if score @s enchantment-continuum_tmp2 matches -45..45 as @n[type=minecraft:marker,tag=enchantment-continuum_adit_execute_marker] at @s run function enchantment-continuum:adit/level2_setting_execute_x
+execute if score @s enchantment-continuum_tmp1 matches -134..-45 if score @s enchantment-continuum_tmp2 matches -45..45 as @n[type=minecraft:marker,tag=enchantment-continuum_adit_execute_marker] at @s run function enchantment-continuum:adit/level2_setting_execute_x
+execute unless score @s enchantment-continuum_tmp2 matches -45..45 as @n[type=minecraft:marker,tag=enchantment-continuum_adit_execute_marker] at @s run function enchantment-continuum:adit/level2_setting_execute_y

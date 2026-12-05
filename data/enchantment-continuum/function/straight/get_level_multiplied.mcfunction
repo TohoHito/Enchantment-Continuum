@@ -1,0 +1,3 @@
+execute if data entity @s "SelectedItem"."components"."minecraft:enchantments"."enchantment-continuum:straight" run return run data get entity @s "SelectedItem"."components"."minecraft:enchantments"."enchantment-continuum:straight" 10
+execute if data entity @s "equipment"."mainhand"."components"."minecraft:enchantments"."enchantment-continuum:straight" run return run data get entity @s "equipment"."mainhand"."components"."minecraft:enchantments"."enchantment-continuum:straight" 10
+execute run return run data get entity @s "equipment"."offhand"."components"."minecraft:enchantments"."enchantment-continuum:straight" 10

@@ -1,0 +1,2 @@
+scoreboard players remove @s enchantment-continuum_cooldown_of_damage_bypasses_cooldown 1
+execute unless score @s enchantment-continuum_cooldown_of_damage_bypasses_cooldown matches 1.. run scoreboard players reset @s enchantment-continuum_cooldown_of_damage_bypasses_cooldown

@@ -1,0 +1,1 @@
+function enchantment-continuum:replant/break_block_macro with entity @s

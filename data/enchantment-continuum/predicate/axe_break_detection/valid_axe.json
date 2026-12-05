@@ -1,0 +1,18 @@
+{
+    "type":"minecraft:entity_properties",
+    "entity":"this",
+    "predicate":{
+        "slots":{
+            "weapon.mainhand":{
+                "items":"#minecraft:axes",
+                "predicates":{
+                    "enchantments":[
+                        {
+                            "enchantments":"#enchantment-continuum:axe_break_detecting"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

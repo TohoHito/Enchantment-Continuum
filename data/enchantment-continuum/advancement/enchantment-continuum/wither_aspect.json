@@ -1,0 +1,37 @@
+{
+    "parent":"enchantment-continuum:enchantment-continuum/strange_enchantments",
+    "display":{
+        "title":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.wither_aspect.title",
+            "fallback":"The Power of Secret Boss...?"
+        },
+        "description":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.wither_aspect.description",
+            "fallback":"Stuff Books in your bag and Eliminate a Wither"
+        },
+        "show_toast":true,
+        "announce_to_chat":true,
+        "frame":"goal",
+        "icon":"minecraft:wither_rose"
+    },
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:inventory_changed",
+            "conditions":{
+                "items":[
+                    {
+                        "predicates":{
+                            "minecraft:stored_enchantments":[
+                                {
+                                    "enchantments":"enchantment-continuum:wither_aspect"
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    }
+}

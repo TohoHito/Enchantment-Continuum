@@ -1,0 +1,1 @@
+$execute positioned $(pos_cast_x) $(pos_cast_y) $(pos_cast_z) positioned ~-0.25 ~-0.25 ~-0.25 as @e[type=minecraft:item,dx=1.5,dy=1.5,dz=1.5,nbt={"Age":0s}] at @s run function enchantment-continuum:compression/processing

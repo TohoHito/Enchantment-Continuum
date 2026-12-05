@@ -1,0 +1,2 @@
+tag @s remove enchantment-continuum_quick_draw_selected
+function enchantment-continuum:quick_draw/attribute_reset

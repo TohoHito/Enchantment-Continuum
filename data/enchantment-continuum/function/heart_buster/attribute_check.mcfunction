@@ -1,0 +1,1 @@
+return run attribute @s minecraft:max_health modifier value get enchantment-continuum:heart_buster

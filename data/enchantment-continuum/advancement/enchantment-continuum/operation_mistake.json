@@ -1,0 +1,48 @@
+{
+    "parent":"enchantment-continuum:enchantment-continuum/hyper_pumpkin",
+    "display":{
+        "title":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.operation_mistake.title",
+            "fallback":"Operation Mistake"
+        },
+        "description":{
+            "type":"translatable",
+            "translate":"advancements.enchantment-continuum.operation_mistake.description",
+            "fallback":"Remove Enchantments by placing an Enchanted Carved Pumpkin"
+        },
+        "show_toast":true,
+        "announce_to_chat":true,
+        "frame":"challenge",
+        "icon":"minecraft:pumpkin",
+        "hidden":true
+    },
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:placed_block",
+            "conditions":{
+                "location":{
+                    "type":"minecraft:all_of",
+                    "terms":[
+                        {
+                            "type":"minecraft:match_block",
+                            "blocks":"minecraft:carved_pumpkin"
+                        },
+                        {
+                            "type":"minecraft:match_tool",
+                            "predicate":{
+                                "items":"minecraft:carved_pumpkin",
+                                "predicates":{
+                                    "minecraft:enchantments":[{}]
+                                }
+                            }
+                        }
+                    ]
+                }
+            }
+        }
+    },
+    "rewards":{
+        "experience":100
+    }
+}

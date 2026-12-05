@@ -1,0 +1,2 @@
+attribute @s minecraft:block_break_speed modifier remove enchantment-continuum:felling_attribute
+tag @s remove enchantment-continuum_felling_attribute

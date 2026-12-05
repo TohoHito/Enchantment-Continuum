@@ -1,0 +1,1 @@
+scoreboard players reset @s enchantment-continuum_quick_draw_cooldown

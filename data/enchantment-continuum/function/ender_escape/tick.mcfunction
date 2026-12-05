@@ -1,0 +1,2 @@
+scoreboard players remove @s enchantment-continuum_ender_escape 1
+execute unless score @s enchantment-continuum_ender_escape matches 1.. run function enchantment-continuum:ender_escape/remove_attribute

@@ -1,0 +1,1 @@
+execute store result score @s enchantment-continuum_ice_time run data get storage enchantment-continuum:tmp ice_aspect.set_time

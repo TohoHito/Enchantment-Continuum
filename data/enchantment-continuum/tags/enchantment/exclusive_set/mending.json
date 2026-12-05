@@ -1,0 +1,8 @@
+{
+    "replace":false,
+    "values":[
+        "minecraft:mending",
+        "minecraft:infinity",
+        "enchantment-continuum:self_regeneration"
+    ]
+}

@@ -1,0 +1,14 @@
+{
+    "replace":false,
+    "values":[
+        "minecraft:item",
+        "minecraft:item_display",
+        "minecraft:block_display",
+        "minecraft:text_display",
+        "#enchantment-continuum:minecarts",
+        "#minecraft:boat",
+        "minecraft:item_frame",
+        "minecraft:glow_item_frame",
+        "minecraft:marker"
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "description":{
+        "type":"translatable",
+        "translate":"enchantment.enchantment-continuum.glaive",
+        "fallback":"Glaive"
+    },
+    "supported_items":"#minecraft:enchantable/sweeping",
+    "exclusive_set":"#enchantment-continuum:exclusive_set/sacrifice",
+    "weight":3,
+    "max_level":1,
+    "min_cost":{
+        "base":25,
+        "per_level_above_first":0
+    },
+    "max_cost":{
+        "base":55,
+        "per_level_above_first":0
+    },
+    "anvil_cost":4,
+    "slots":["mainhand"],
+    "effects":{}
+}

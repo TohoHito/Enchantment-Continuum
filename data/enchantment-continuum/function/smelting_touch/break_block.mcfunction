@@ -1,0 +1,1 @@
+function enchantment-continuum:smelting_touch/break_block_macro with entity @s

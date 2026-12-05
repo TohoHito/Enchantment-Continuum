@@ -1,0 +1,9 @@
+{
+    "replace":false,
+    "values":[
+        "minecraft:thorns",
+        "enchantment-continuum:anticyclone",
+        "enchantment-continuum:poison_skin",
+        "enchantment-continuum:grilling_skin"
+    ]
+}

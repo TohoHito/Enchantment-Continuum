@@ -1,0 +1,21 @@
+{
+    "criteria":{
+        "A":{
+            "trigger":"minecraft:used_totem",
+            "conditions":{
+                "player":{
+                    "type":"minecraft:entity_properties",
+                    "entity":"this",
+                    "predicate":{
+                        "minecraft:entity_tags":{
+                            "any_of":["enchantment-continuum_charging"]
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "rewards":{
+        "function":"enchantment-continuum:charging/totem"
+    }
+}

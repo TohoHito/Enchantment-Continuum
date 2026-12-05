@@ -1,0 +1,35 @@
+{
+    "description":{
+        "type":"translatable",
+        "translate":"enchantment.enchantment-continuum.fleetness",
+        "fallback":"Fleetness"
+    },
+    "supported_items":"#minecraft:enchantable/leg_armor",
+    "exclusive_set":"#enchantment-continuum:exclusive_set/speed",
+    "weight":4,
+    "max_level":2,
+    "min_cost":{
+        "base":10,
+        "per_level_above_first":0
+    },
+    "max_cost":{
+        "base":25,
+        "per_level_above_first":0
+    },
+    "anvil_cost":1,
+    "slots":["legs"],
+    "effects":{
+        "minecraft:attributes":[
+            {
+                "attribute":"minecraft:movement_speed",
+                "id":"enchantment-continuum:fleetness",
+                "operation":"add_multiplied_base",
+                "amount":{
+                    "type":"minecraft:linear",
+                    "base":0.1,
+                    "per_level_above_first":0.1
+                }
+            }
+        ]
+    }
+}

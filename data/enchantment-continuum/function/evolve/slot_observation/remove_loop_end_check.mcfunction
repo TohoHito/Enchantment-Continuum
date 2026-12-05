@@ -1,0 +1,1 @@
+$return run data get storage enchantment_plus:player_data "$(UUID)"."evolve"."owning_id"[$(remove_loop)]

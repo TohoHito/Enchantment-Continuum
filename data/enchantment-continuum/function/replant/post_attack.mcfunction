@@ -1,0 +1,1 @@
+function enchantment-continuum:replant/post_attack_macro with entity @s

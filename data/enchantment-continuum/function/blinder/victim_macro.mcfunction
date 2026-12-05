@@ -1,0 +1,1 @@
+$scoreboard players set @s enchantment-continuum_blinder $(time)

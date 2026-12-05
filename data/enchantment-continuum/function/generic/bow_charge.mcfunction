@@ -1,0 +1,2 @@
+execute if score @s enchantment-continuum_bow_charge = @s enchantment-continuum_bow_charge_d run function enchantment-continuum:generic/bow_charge_reset
+execute if score @s enchantment-continuum_bow_charge matches -2147483648..2147483647 store result score @s enchantment-continuum_bow_charge_d run scoreboard players get @s enchantment-continuum_bow_charge

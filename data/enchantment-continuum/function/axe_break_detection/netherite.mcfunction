@@ -1,0 +1,2 @@
+scoreboard players reset @s enchantment-continuum_netherite_axe
+function enchantment-continuum:axe_break_detection/used

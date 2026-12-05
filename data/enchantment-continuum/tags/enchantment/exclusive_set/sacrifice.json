@@ -1,0 +1,17 @@
+{
+    "replace":false,
+    "values":[
+        "enchantment-continuum:sacrifice",
+        "enchantment-continuum:infighting",
+        "enchantment-continuum:dagger",
+        "enchantment-continuum:lightweight",
+        "enchantment-continuum:hematophagia",
+        "enchantment-continuum:quick_draw",
+        "enchantment-continuum:shadow_boost",
+        "enchantment-continuum:lubrication",
+        "enchantment-continuum:heart_buster",
+        "enchantment-continuum:brave",
+        "enchantment-continuum:glaive",
+        "enchantment-continuum:armor_buster"
+    ]
+}

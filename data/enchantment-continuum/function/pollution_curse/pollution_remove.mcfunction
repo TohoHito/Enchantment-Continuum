@@ -1,0 +1,2 @@
+tag @s remove enchantment-continuum_pollution_curse_polluted_air
+attribute @s minecraft:max_health modifier remove enchantment-continuum:polluted_air

@@ -1,0 +1,2 @@
+scoreboard players reset @s enchantment-continuum_iron_hoe
+function enchantment-continuum:hoe_break_detection/used

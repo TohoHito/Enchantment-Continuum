@@ -1,0 +1,1 @@
+function enchantment-continuum:magnet/break_block_macro with entity @s

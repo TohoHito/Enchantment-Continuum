@@ -1,0 +1,5 @@
+execute if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:flags":{"is_in_water":true}}} if entity @s[type=!minecraft:player] run function enchantment-continuum:pollution_curse/polluted_water_apply
+execute if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:flags":{"is_in_water":true},"minecraft:type_specific/player":{"gamemode":["adventure","survival"]}}} run function enchantment-continuum:pollution_curse/polluted_water_apply
+execute if entity @s[type=!minecraft:player] run function enchantment-continuum:pollution_curse/pollution_apply
+execute if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:type_specific/player":{"gamemode":["adventure","survival"]}}} run function enchantment-continuum:pollution_curse/pollution_apply
+execute if entity @s[type=minecraft:player] run function enchantment-continuum:pollution_curse/player_wart_search

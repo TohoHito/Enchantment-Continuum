@@ -1,0 +1,2 @@
+execute if predicate enchantment-continuum:generic/is_in_nether run item modify entity @s weapon.mainhand {"type":"set_custom_data","tag":{"enchantment-continuum":{"pig_dream":{"nether":true}}}}
+execute unless predicate enchantment-continuum:generic/is_in_nether run item modify entity @s weapon.mainhand {"type":"set_custom_data","tag":{"enchantment-continuum":{"pig_dream":{"nether":false}}}}

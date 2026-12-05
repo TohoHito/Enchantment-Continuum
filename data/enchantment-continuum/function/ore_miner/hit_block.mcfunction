@@ -1,0 +1,3 @@
+execute if block ~ ~ ~ #enchantment-continuum:ores if data entity @s "SelectedItem" run function enchantment-continuum:ore_miner/attribute_setter {"Path":"\"SelectedItem\""}
+execute if block ~ ~ ~ #enchantment-continuum:ores if data entity @s "equipment"."mainhand" run function enchantment-continuum:ore_miner/attribute_setter {"Path":"\"equipment\".\"mainhand\""}
+execute unless block ~ ~ ~ #enchantment-continuum:ores run attribute @s minecraft:mining_efficiency modifier remove enchantment-continuum:ore_miner

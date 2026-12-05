@@ -1,0 +1,35 @@
+{
+    "description":{
+        "type":"translatable",
+        "translate":"enchantment.enchantment-continuum.fetter_curse",
+        "fallback":"Curse of Fetter"
+    },
+    "supported_items":"#minecraft:enchantable/leg_armor",
+    "exclusive_set":"#enchantment-continuum:exclusive_set/speed",
+    "weight":2,
+    "max_level":2,
+    "min_cost":{
+        "base":10,
+        "per_level_above_first":10
+    },
+    "max_cost":{
+        "base":20,
+        "per_level_above_first":10
+    },
+    "anvil_cost":2,
+    "slots":["legs"],
+    "effects":{
+        "minecraft:attributes":[
+            {
+                "attribute":"minecraft:movement_speed",
+                "id":"enchantment-continuum:fetter_curse",
+                "operation":"add_multiplied_base",
+                "amount":{
+                    "type":"minecraft:linear",
+                    "base":-0.1,
+                    "per_level_above_first":-0.1
+                }
+            }
+        ]
+    }
+}

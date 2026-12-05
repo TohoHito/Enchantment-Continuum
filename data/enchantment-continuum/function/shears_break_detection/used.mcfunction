@@ -1,0 +1,1 @@
+execute if predicate enchantment-continuum:shears_break_detection/valid_shears run function enchantment-continuum:shears_break_detection/valid_used

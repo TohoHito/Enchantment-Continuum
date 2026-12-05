@@ -1,0 +1,2 @@
+$data modify storage enchantment-continuum:tmp "evolve"."item" set value $(item)
+function enchantment-continuum:evolve/slot_observation/death_reset_database_write with storage enchantment-continuum:tmp "evolve"."item"."components"."minecraft:custom_data"."enchantment-continuum"."evolve"

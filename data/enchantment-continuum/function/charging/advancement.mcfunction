@@ -1,0 +1,4 @@
+execute store success score @s enchantment-continuum_tmp1 run function enchantment-continuum:charging/lightning_check with entity @s
+execute if score @s enchantment-continuum_tmp1 matches 1.. if predicate enchantment-continuum:generic/has_empty_book run function enchantment-continuum:charging/apply
+execute if score @s enchantment-continuum_tmp1 matches 1.. if predicate enchantment-continuum:generic/has_empty_book if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"slots":{"armor.chest":{"predicates":{"minecraft:enchantments":[{"enchantments":"enchantment-continuum:charging"}]}}}}} run advancement grant @s only enchantment-continuum:enchantment-continuum/self_replication
+advancement revoke @s only enchantment-continuum:charging_apply
