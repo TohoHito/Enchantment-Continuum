@@ -6,4 +6,4 @@ data merge storage enchantment-continuum:resource \
         "pollution_curse_grower_max_length":30,\
         "burst_shot_cooldown":2\
     }
-tellraw @a {"translate":"commands.enchantment-continuum.initialize","fallback":"Enchantment Continuum initializztion successful"}
+tellraw @a {"translate":"commands.enchantment-continuum.initialize","fallback":"Enchantment Continuum initialization successful"}
