@@ -1,4 +1,3 @@
-say disc
 data modify storage enchantment-continuum:tmp "ender_quiver"."id" set from entity @s "equipment"."mainhand"."components"."minecraft:custom_data"."enchantment-continuum"."ender_quiver"."id"
 data modify storage enchantment-continuum:tmp "ender_quiver"."hand" set value "offhand"
 function enchantment-continuum:ender_quiver/disc_to_bows with storage enchantment-continuum:tmp "ender_quiver"

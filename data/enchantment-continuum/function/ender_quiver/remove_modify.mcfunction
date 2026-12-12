@@ -1,4 +1,3 @@
-say a
 summon minecraft:armor_stand ~ ~ ~ {"Marker":true,"Tags":["enchantment-continuum_ender_quiver_copy"],Invisible:true}
 tag @s add enchantment-continuum_ender_quiver_removing_player
 $item replace entity @n[type=minecraft:armor_stand,tag=enchantment-continuum_ender_quiver_copy] weapon.mainhand from entity @s $(slot).$(index)
