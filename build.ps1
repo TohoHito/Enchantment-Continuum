@@ -8,7 +8,7 @@ $ErrorActionPreference = "Stop"
 $Root = $PSScriptRoot
 $OutputDir = Join-Path $Root "dist"
 $StageDir = Join-Path $OutputDir "staging"
-$ZipPath = Join-Path $OutputDir "enchantment_continuum-$Version.zip"
+$ZipPath = Join-Path $OutputDir "Enchantment-Continuum_$Version.zip"
 
 # 配布対象
 $Files = @(
